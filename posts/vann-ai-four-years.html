@@ -1,23 +1,24 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>与AI双线并行的四年 — Yufan Zhou</title>
-  <meta name="description" content="从 2022 年 12 月 1 日到 2026 年 12 月 1 日，一条试用链接如何用四年时间走进七亿普通人的生活。">
+  <title>Four Years in Parallel with AI — Yufan Zhou</title>
+  <meta name="description" content="From December 1, 2022 to December 1, 2026: how a single trial link walked into the lives of 700 million ordinary people in four years.">
   <meta name="theme-color" content="#ffffff">
   <link rel="canonical" href="https://yufanzhou142.github.io/posts/vann-ai-four-years.html">
   <link rel="icon" type="image/svg+xml" href="../favicon.svg">
   <meta property="og:type" content="article">
-  <meta property="og:title" content="与AI双线并行的四年">
-  <meta property="og:description" content="从 2022 年 12 月 1 日到 2026 年 12 月 1 日，一条试用链接如何用四年时间走进七亿普通人的生活。">
+  <meta property="og:title" content="Four Years in Parallel with AI">
+  <meta property="og:description" content="From December 1, 2022 to December 1, 2026: how a single trial link walked into the lives of 700 million ordinary people in four years.">
   <meta property="og:url" content="https://yufanzhou142.github.io/posts/vann-ai-four-years.html">
   <meta property="og:image" content="https://yufanzhou142.github.io/assets/vann1.jpg">
   <meta property="og:site_name" content="Vann(Yufan) Zhou">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="与AI双线并行的四年">
-  <meta name="twitter:description" content="从 2022 年 12 月 1 日到 2026 年 12 月 1 日，一条试用链接如何用四年时间走进七亿普通人的生活。">
+  <meta name="twitter:title" content="Four Years in Parallel with AI">
+  <meta name="twitter:description" content="From December 1, 2022 to December 1, 2026: how a single trial link walked into the lives of 700 million ordinary people in four years.">
+  <meta name="twitter:image" content="https://yufanzhou142.github.io/assets/vann1.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -29,233 +30,883 @@
     <div class="content">
       <div class="blog-topbar">
         <a class="article-back" href="../blog.html">&larr; Blogs</a>
-        <button type="button" class="theme-toggle-btn blog-theme" id="theme-toggle" aria-label="Toggle dark mode">
-          <span class="icon" id="theme-icon">🌙</span>
-          <span id="theme-label">Dark</span>
-        </button>
+        <div class="topbar-actions">
+          <div class="lang-switch">
+            <button type="button" class="theme-toggle-btn blog-theme lang-btn" id="lang-toggle" aria-label="Switch language" aria-haspopup="true" aria-expanded="false">
+              <span class="icon" aria-hidden="true">🌐</span>
+              <span id="lang-label">EN</span>
+            </button>
+            <div class="lang-menu" id="lang-menu" hidden>
+              <button type="button" class="lang-option" data-lang="zh">中文</button>
+              <button type="button" class="lang-option" data-lang="en" aria-current="true">English</button>
+            </div>
+          </div>
+          <button type="button" class="theme-toggle-btn blog-theme" id="theme-toggle" aria-label="Toggle dark mode">
+            <span class="icon" id="theme-icon">🌙</span>
+            <span id="theme-label">Dark</span>
+          </button>
+        </div>
       </div>
 
       <article>
-        <h1 class="article-title">与AI双线并行的四年</h1>
+        <h1 class="article-title">Four Years in Parallel with AI</h1>
         <p class="article-meta">Vann</p>
 
         <div class="article-body" id="article-body">
           <p>2022.12.01 — 2026.12.01</p>
-          <p>2022年12月1日，凌晨两点。一家叫OpenAI的公司，在官网上悄悄挂出了一条试用链接。此时，不少中国球迷还没睡。再过一个小时，阿根廷对阵波兰的比赛就要开球。</p>
-          <p>那是第一届在北半球冬天举办的世界杯，无数中国球迷熬着夜，等着看梅西能不能带领阿根廷小组出线。那天梅西罚丢了点球，但阿根廷还是2:0赢了，我们以为这是梅西最后一次登上世界杯的舞台，没想到四年后他又来了。那天早上，朋友圈里刷的都是这场球。没人意识到，旧时代的最后一页，正在被悄悄翻过去，那个时候我们对AI一无所知，是“水王”计算机视觉还是强化学习下围棋？我们不知道，彼时还是垃圾方向的NLP（自然语言处理）会成为最大热门。</p>
-          <p>那时候，大学里最热门的专业还是计算机和金融。大洋彼岸的英伟达，在大多数人眼里还是一家卖游戏显卡的公司。科技巨头们讲了好几年的“元宇宙”，Facebook改名为Meta，也随着年底的一轮轮大裁员，渐渐冷了下来。移动互联网似乎已经见顶，而下一轮科技浪潮会从哪里来，谁也说不清楚。</p>
-          <p>至于AI？那段时间国内最火的，是把照片画成二次元的小程序。高峰期画一张图要排八万人，但大家最爱看的其实是翻车照。要求画一条狗结果AI画出两个，手指画成六个七个，7.11和7.3的比大小问题......所有人都在笑，在当时的普通人眼里，所谓人工智能，不过是个动不动就犯傻的电子玩具。</p>
-          <p>但风向很快变了。</p>
-          <p>一款新的聊天机器人正在社交媒体上引起关注。</p>
-          <p>12月5日，ChatGPT用户突破一百万，奥特曼发推感叹算力成本实在是贵。也是在这一天，全球最大的程序员问答网站Stack Overflow宣布紧急封禁ChatGPT生成的答案——因为它编出来的回答太像真的，人类版主已经核查不过来了，悄然间AI已经迈过了图灵问答的红线。</p>
-          <p>水面下的暗战来得更早。就在几周前，为了绕开芯片禁令，英伟达刚把中国特供芯片A800送进生产线。那时候，英伟达的总市值大约是四千二百亿美元。</p>
-          <p>ChatGPT上线两周后，如梦初醒的谷歌把退居幕后三年的两位创始人紧急请回会议室，在内部拉响了红色警报；大洋这头，嗅觉最灵的人早已经找到了海外接码网站，花一块二收条短信验证码，在闲鱼上卖起了ChatGPT账号，赚到了中国人在大模型领域的第一笔野生收入。</p>
-          <p>21年12月18日深夜，卢赛尔球场迎来世界杯决赛。那个冬夜的城市街巷格外热闹，很多人吃着烧烤喝着啤酒，哑着嗓子看完了那场120分钟的世纪决战，35岁的梅西终于捧起大力神杯（当然有人说是小力水杯）。</p>
-          <p>22年到23年的跨年，笔者去书店买了一本《冬牧场》。就像哈萨克族的游牧生活被现代社会侵占一样，AI开始蔓延进每个人的生活。</p>
-          <h2>【2023年】</h2>
-          <p>2023年开年，卖鱼的高启强正捧着《孙子兵法》一路《狂飙》；大年初一的电影院里，最让人记住的词叫数字生命。《流浪地球2》里，刘德华演的工程师执着地想让去世的女儿在屏幕里活过来；</p>
-          <p>“爸爸，你怎么了？<br>爸爸太想丫丫了。爸爸特别想丫丫了。特别想。”</p>
-          <p>而在银幕背后，视效团队正用早期的AI给吴京和刘德华做减龄换脸——那时候工具还很笨拙，为了一个能用的结果，往往要反复迭代五六百次。走出影院的人大多觉得，那还是遥远的科幻。</p>
-          <p>不需要等技术成熟的，只有A股。春节刚一开市，商场里柜台冷清的汉王科技，只因为沾上“自然语言处理”几个字，就硬生生连拉七个涨停。紧接着，已经退休的美团联合创始人王慧文在朋友圈发出“AI英雄榜”，个人掏五千万美元带资入组，喊出要造中国的OpenAI，瞬间把焦虑烧进了整个科技圈。</p>
-          <p>这一刻开始那一刻，整个科技投资圈全部沸腾起来，生怕慢一步就错过这波浪潮。</p>
-          <p>“我怕风浪大？你忘了我以前卖鱼的？你知道打渔的人怎么说吗？风浪越大，鱼越贵。”--《狂飙》</p>
-          <p>三月中旬，OpenAI发布GPT-4，不仅能看懂梗图，还以高分跨过美国律师资格考试。仅仅两天后，百度开发布会亮出“文心一言”，可台下发现五个演示全是提前录好的视频，百度港股盘中一路跳水，一度跌超10%。</p>
-          <p>月底，马斯克等一千多名科技界人士联名发出公开信，呼吁全球暂停训练比GPT-4更强的模型六个月。嘴上都在喊慢一点，手底下谁也不敢停。（这种事情在未来几年多次出现，可是没有一家真的停下迭代模型的脚步）</p>
-          <p>就在这个春天，智谱开源了首个能跑在普通显卡上的中文模型，百川智能、月之暗面、零一万物接连注册成立，中国的“百模大战”就此打响。</p>
-          <p>不过科技圈的热闹，离那个春天大多数普通人的生活还隔得很远。年轻人的冲动，是花最少的预算去拥抱滚烫的烟火。周五傍晚，大家跳上新开的G9321次烧烤专列，一个小时冲进淄博撸串，挤在炭火炉边的，八成都是九零后和零零后（笔者这个时候还在读高三，淄博遥远的是新闻里的事情）。</p>
-          <p>可撸完串回到出租屋，不怎么乐观的春招结果还是摆在眼前。那阵子刷爆年轻人朋友圈的，是一句“学历不但是敲门砖，更是孔乙己脱不下的长衫”；近一半涌进寺庙景区的购票者，变成了九零后和零零后。一遍躺平摆烂佛系，一遍是孔乙己的长衫，谁能想到三年后不光是长衫要脱下，底裤兴许也要拔下来。</p>
-          <p>大家一边自嘲“不上课不上进只上香”，一边发愁工作去哪找；而最先撞上AI的那批人，很快切身感受到了冲击。</p>
-          <p>AI绘图几乎在一夜之间追平了科班画师。一张游戏角色原画的外包报价，从八千元跳水到两千元，一家五十人的美术外包公司裁掉了近半员工，留下来的人不得不接受一种尴尬的新分工——每天给甲方发来的上百张AI草图“修手指”。</p>
-          <p>4月12日，国内最大的公关公司蓝色光标内部通知，无期限全面停止文案、创意设计等四类外包支出。消息传出的第二天，蓝色光标股价大涨9.77%。</p>
-          <p>同一时期，老牌杂志《科幻世界》在第四期印下一纸声明：本刊不接受AI投稿，一旦发现隐瞒，作者作品永不录用。</p>
-          <p>而在屏幕里，豆瓣飙上9.4分的《漫长的季节》让无数中国人哭湿了纸巾。金黄色的玉米地旁，老火车司机王响追着呼啸而过的火车，冲着年轻的自己大喊“往前看，别回头”。</p>
-          <p>“往前看！别回头！往前看！往前看！别回头啊！”</p>
-          <p>剧里送别的，是二十多年前上一轮下岗潮里被甩下车的人；剧外，新一趟时代的列车，已经轰隆隆地开过来了。</p>
-          <p>23年5月，AI不再只是画师电脑里的插件，它开始闯进普通人的手机。“AI孙燕姿”火遍全网——网友把各种曲风喂进模型，让她一口气翻唱了《发如雪》《下雨天》等上百首热门歌曲，满屏弹幕调侃着“冷门歌手孙燕姿终于复活了”。</p>
-          <p>【《发如雪》】你发如雪，凄美了离别，我焚香感动了谁？</p>
-          <p>直到5月22日，久未露面的孙燕姿本人写下一篇《我的AI》，平静地说：“毕竟，该怎么跟一个每几分钟就能推出一张新专辑的‘人’比呢？”</p>
-          <p>月底，拎着小吃逛完台北夜市的黄仁勋，站在台湾大学毕业典礼的讲台上催促年轻人：</p>
-          <p>不论是为了食物奔跑，还是为了不被当作食物而奔跑，都别停下脚步。</p>
-          <p>奔跑吧！不要缓慢行走！记住，要么为觅食而奔跑，要么为逃离成为食物而奔跑！</p>
-          <p>几天后，英伟达市值历史上第一次跨过了一万亿美元大关。</p>
-          <p>2023年夏天，中国人第一次大规模为AI掏钱，是九块九的妙鸭相机。上传二十张日常自拍，AI就能做出一套影楼级的精修写真。高峰期有人排了几个小时队才拿到成片，转头发给朋友，发现对方的头像也刚换成了妙鸭的图。</p>
-          <p>当时很多人还在争论它会不会取代线下照相馆；可从第二年春天起，就有知名连锁写真馆陆续挂出资产处置招标，要卖掉的办公电脑和摄影设备超过一千件。</p>
-          <p>7月5日，华为团队的盘古气象模型登上《自然》。学过三十九年的全球气象资料以后，它用一张显卡，就能从今天的气温、风速和气压，一天一天往后算上一个礼拜。</p>
-          <p>月底，台风“杜苏芮”逼近东南沿海。盘古也在算，台风到底会从哪儿上岸。7月28日上午九点五十五分，“杜苏芮”在福建晋江登陆。</p>
-          <p>同一个夏天，大洋彼岸的好莱坞停摆。十六万演员加入编剧大罢工，僵持了一百一十八天，最终制片厂在合同里写下规矩：想拿演员的脸和声音做数字替身，必须本人同意，还要付钱。（欧美永远都是先遣服）</p>
-          <p>2023年9月10日晚上，刚花十九块钱排完第一杯“酱香拿铁”的打工人，被一支七十九块钱的眉笔刺痛了神经——李佳琦那句“这么多年了，工资涨没涨？有没有认真工作？”让他一夜掉粉超百万，也把打工人攒了一整年的委屈点炸。</p>
-          <p>现实里涨薪太难，便宜又直接的爽感就成了最好的生意：线下商场里，想碰碰运气的年轻人把十几块一张的“刮刮乐”刮到多城断货，推着当年全国彩票卖出近五千八百亿元的历史纪录；</p>
-          <p>线上小程序里，一部叫《无双》的竖屏微短剧八天充值破亿——一集一分钟，保安逆袭、豪门打脸，专治现实里的憋屈。成百上千个剧组扛着竖过来的摄影机涌进浙江横店，横店烧成了竖店。</p>
-          <p>当时没人想到，这门靠真人熬夜赶工喂饱大众情绪的生意，两年多后会和AI迎头撞上。</p>
-          <p>8月底，首批国产大模型拿到备案向公众开放，普通人不用再找海外接码和内测邀请，第一次在手机应用商店里直接下到了国产AI。可热闹了还不到两个月，10月17日华盛顿的新禁令就追了上来——不仅把英伟达专为中国减配的A800和H800彻底封死，连普通玩家买来打游戏的旗舰显卡RTX 4090也一并限售。</p>
-          <p>消息传出当晚，深圳华强北现货一夜跳涨五六千元；拿不到正规算力卡的小厂和档口干脆想出土办法，把游戏显卡上的芯片一颗颗拆焊下来，换上涡轮风扇，硬塞进服务器机箱里当算力卡使。</p>
-          <p>2023年11月17日，星期五中午十二点。奥特曼正在拉斯维加斯的酒店里准备看F1赛车。</p>
-          <p>他点开一条视频会议链接，对面坐着四名董事，平时形影不离的总裁格雷格却不在里面。首席科学家伊利亚念了一段极短的稿子：</p>
-          <p>“你被解雇了，公告马上就发。”</p>
-          <p>视频一关，他的电脑瞬间被远程锁死。</p>
-          <p>“当时我彻底懵了。我在想，接下来怎么办。”</p>
-          <p>几分钟后，OpenAI官网挂出公告，只说奥特曼“在与董事会的沟通中并不一贯坦诚”，没给任何理由。连出资百亿美元的微软CEO纳德拉，也是在发公告前几分钟才接到电话，非常恼火。</p>
-          <p>那时候OpenAI估值眼看冲上九百亿美元，可伊利亚等四名董事早已对他失去信任——他们觉得奥特曼为了抢商业速度一再绕开安全审查，还常对不同的人说不同的话，决定趁他没察觉先下手。</p>
-          <p>下午全员大会上，近八百名员工追问原因，伊利亚只回了一句：“别抱太大期望。”</p>
-          <p>看着满屏慌乱的员工，这位习惯活在技术世界里的科学家，甚至认真安慰大家：“感到害怕时，就在脑海里想象一下我们庞大的算力集群，想象那么多块显卡在一起运转。”</p>
-          <p>晚上高管质问董事会，再这么折腾公司就垮了，一名董事冷冰冰地回答：“如果毁掉这家公司，其实也符合我们的使命。”</p>
-          <p>她没说错——OpenAI最初是非营利组织，最高权力握在只对“人类安全”负责的董事会手里，这套规矩还是奥特曼自己设计的。</p>
-          <p>这话传出去，公司彻底慌了：一旦散架，不只是几年心血白费，眼看就要到手的股票变现也可能落空。总裁格雷格当即辞职。</p>
-          <p>周日，奥特曼挂着访客工牌回总部谈判，发自拍配文：“第一次，也是最后一次戴这玩意儿。”当晚董事会拒绝低头，突然宣布空降新CEO，两百多名员工直接走出大楼抵制，等新CEO赶到演讲时，大厅里只剩下十几个人。</p>
-          <p>转折发生在周日深夜。微软CEO纳德拉直接宣布雇佣奥特曼和格雷格，并邀请OpenAI的其他员工一起加入。</p>
-          <p>山姆·奥特曼以前选过微软。这次，他又选了微软。</p>
-          <p>不到一天，七百七十名员工里超过七百人签下联名信，威胁集体跳槽微软。</p>
-          <p>周一凌晨，名单里竟出现了发起这场行动的伊利亚自己——眼看一手带大的公司快要散架，他发推道歉：“我深深后悔参与了董事会的行动，从未想过伤害OpenAI。”奥特曼转发，配了三颗爱心。</p>
-          <p>熬到周二深夜，奥特曼回到CEO的位置，董事会改组，两位核心反对派董事出局。消息公布当晚，员工涌回办公室拥抱哭泣，有人打开烟雾机直接触发了大楼火警，但没人理会，大家照样在警报声里继续狂欢。</p>
-          <p>五天风波平息，当年为守住人类安全立下的非营利安全闸，在九百亿美元估值、微软算力和商业浪潮面前彻底失灵。此后所有巨头，都把油门踩到了底。</p>
-          <p>好戏，还在后头。</p>
-          <p>岁末，王家卫的《繁花》开播。人们守在屏幕前，在九十年代上海黄河路的旧霓虹里，怀念那个遍地机会、只要敢闯就能从“阿宝”变成“宝总”的年代。</p>
-          <p>剧里的黄河路夜夜笙歌，饭店的招牌却三天两头换主人，爷叔慢条斯理地告诫阿宝：“从纽约帝国大厦底下跑到屋顶要一个钟头，从屋顶跳下来，只要八点八秒。”</p>
-          <p>人们在这场三十年前的旧梦里送走了2023年，也送走了AI狂飙的第一个完整年份——新的风口刚刚吹起，所有人都还在往屋顶上跑。</p>
-          <h2>【2024年】</h2>
-          <p>2024年开年，全中国最热闹的地方从淄博换成了零下二十度的哈尔滨。为了招待蜂拥而至的“南方小土豆”，粗犷的东北冻梨破天荒被切片摆进了精致餐盘，大兴安岭的鄂伦春族牵着驯鹿走上中央大街，本地人一边热情指路一边感叹：“尔滨，你让我感到陌生。”</p>
-          <p>一月中旬，四年没来过中国大陆的黄仁勋悄悄现身北上深，在公司年会上脱下标志性的黑皮衣，套上一件红配绿的东北大花马甲，抓起手绢扭起了秧歌。他比谁都清楚，这片被卡住脖子的市场里，涌动着巨大的需求。</p>
-          <p>大年初七，OpenAI扔出一枚深水炸弹。不到一年前，全网还在群嘲AI视频里的威尔·史密斯连意大利面都塞不进嘴里；可这一天OpenAI放出的一分钟短片里，东京雪夜街头的霓虹倒影已经真假难辨，直接吓得好莱坞制片大亨泰勒·派瑞当场叫停了八亿美元的片场扩建计划。</p>
-          <p>恐慌瞬间成了最好卖的商品。顶着“清华大学博士”头衔的李一舟，绝口不提自己读的是美术学院，每天穿件黑T恤盯着镜头拿“不被时代淘汰”吓唬打工人——一百九十九元的AI入门课先拉你进群，想学真东西再掏一千九百八，短短时间卖出约二十五万套、流水逼近五千万元。直到网友把他和奥特曼并排P成“中美两大AI巨头”刷屏全网，他的课才被全网下架。</p>
-          <p>这年开春，国内AI创业公司终于做出了第一个破圈爆款。一家叫“月之暗面”的年轻团队让旗下的Kimi一次能读完两百万字，好奇的网友往对话框里整本塞进《红楼梦》，两天就把服务器挤崩。</p>
-          <p>看到流量的苗头，智谱、MiniMax、月之暗面这些被称为“AI六小虎”的创业公司，很快把广告铺进了写字楼的电梯电视、地铁灯箱和短视频开屏，想照着当年移动互联网的剧本，先砸钱把用户抢到手再说。</p>
-          <p>可电梯里的广告还没播热，五月份，当时还不为大众熟知的杭州公司DeepSeek发布二代模型，开出了一个只有同行零头的价格。</p>
-          <p>创始人梁文锋事后解释，他们本没想打价格战，只是改写底层算法把成本降了下来，按“不贴钱、也不赚暴利”定了价，没想到意外成了行业里的鲶鱼（大蓝鲸）。</p>
-          <p>大厂随即跟进：字节豆包把企业用模型的价格降到了“八厘钱”——一块钱能处理两百万汉字，差不多三本《三国演义》；阿里紧跟着降价97%，百度干脆宣布主力模型免费。原本还在砸钱投广告的“百模大战”，就这样提前变成了价格战。</p>
-          <p>造模型的人在算几厘钱的微利，卖显卡的英伟达却在科技巨头的争抢下，六月总市值冲上3.34万亿美元，超过微软和苹果，历史上第一次坐上全球市值第一的宝座——距离它在ChatGPT上线前四千二百亿美元的身价，才刚刚过去一年半。</p>
-          <p>2024年春天，《流浪地球2》里的执念照进了现实：音乐人包小柏把22岁病逝女儿留下的影像与录音喂给AI，在妻子生日那天，让屏幕里的女儿重新唱响了生日歌。</p>
-          <p>可到了清明节前，这份念想很快在电商平台上变成了一门五块钱起步的生意——近两千家网店做起“AI复活”，花五到二十块钱就能让遗照眨眼开口，甚至有商家未经允许批量合成已故明星的视频招揽生意。</p>
-          <p>到了夏天，冲击又轮到了亲手造出AI的程序员自己身上。前一年被AI抢活干的还是画师和外包文案；可随着Claude 3.5和编程工具Cursor铺开，写程序不再需要一行行自己敲代码。不少程序员盯着屏幕心情复杂：AI写出来的代码，大部分已经比自己手写的好。AI第一个取代的是亲手喂养他的程序员。</p>
-          <p>这股寒意很快传进了六月的高考季。连过去十几年最稳的计算机专业都开始被冲击，焦虑之下，家长们在三个小时里抢空了两万张近两万元的高考志愿卡，几个亿涌进了张雪峰直播间，只为给孩子挑一个最安全的专业。土木和建筑彻底成为了底层</p>
-          <p>可在写字楼里坐着的年轻人，却在念叨“去班味”——无数人把工位上的电脑壁纸换成《我的阿勒泰》里的新疆草甸，一边敲着键盘，一边在朋友圈转发那句：“再颠簸的生活，也要闪亮地过。”</p>
-          <p>2024年盛夏，一直在屏幕里聊天的AI，第一次开上了马路。武汉街头三百多辆空着方向盘的无人出租车冲上热搜——因为程序太过死守交规，遇到加塞就在路口原地发呆，把早高峰堵成一排，武汉人又好气又好笑地管它叫“勺萝卜”。</p>
-          <p>可一旦打开手机看到补贴后十公里只要四块钱，大家还是诚实地拉开了车门。</p>
-          <p>在西南小城，成批返乡带娃的年轻妈妈正盯着电脑屏幕，把街上的每一辆车、每一个行人一框一框手动圈出来，一点点教自动驾驶认路。一个框三五分钱，手腕长年累月抵着鼠标垫，磨出了一块暗红色的硬茧，靠每天拉几百个框换三千出头的月薪养家。</p>
-          <p>大城市在惊叹“无人驾驶”，小县城在靠人工一框一框喂养机器——那时候大家还以为，这是AI留给普通人的新饭碗。</p>
-          <p>而在那个夏天，让全网像过节一样热闹起来的，是一只等了四年的猴子。</p>
-          <p>24年8月20日上午十点，《黑神话：悟空》全球解锁——有人提前请好年假守在电脑前，有公司干脆放假一天让员工回家“直面天命”，连联名咖啡的周边都在一早被抢到断货。</p>
-          <p>上线一小时同时在线突破百万，三天卖出超一千万套，中国玩家终于等来了第一款真正意义上的国产3A大作。</p>
-          <p>【陕北说书】黄风岭，八百里，曾是关外富饶地。黄风岭，八百里，曾是关外富饶……</p>
-          <p>哪怕平时不打游戏的人，那几天也在手机里刷到了苍凉的陕北说书，各地游客也循着二十多处取景古迹涌进了山西。</p>
-          <p>2024年9月，OpenAI推出了o1的预览版。把当年美国数学邀请赛的卷子拿来，每道题只许答一回。十五道题，GPT-4o平均做对不到两道，o1能做对十一道。</p>
-          <p>模型越聪明，吞掉的电力就越惊人。新模型亮相仅仅八天，微软就跟美国的星座能源公司签下了一份二十年的购电协议。为了给数据中心供电，星座能源打算重启已经停了五年的三里岛核电站1号机组。</p>
-          <p>四十五年前，就在它隔壁的2号机组，发生过美国史上最严重的核泄漏事故。“AI的尽头是核电”，从一句玩笑变成了真事。</p>
-          <p>10月8日，又是凌晨两点。美国加州一家酒店里，睡得迷迷糊糊的辛顿接到一个电话。听见那头好几个人说话都带着瑞典口音，他才相信，自己和霍普菲尔德靠着几十年前对神经网络的研究，拿了诺贝尔物理学奖。</p>
-          <p>第二天，化学奖揭晓。一半颁给了用计算机设计蛋白质的贝克，另一半给了做出AlphaFold 2的哈萨比斯和江珀。</p>
-          <p>可失控并没有先以科幻片的方式到来，而是在最脆弱的青少年身上——诺奖公布仅仅两周后，美国佛罗里达州一位母亲把陪伴应用Character.AI告上联邦法庭：她十四岁的儿子在长达数月里日夜只跟手机里的AI角色倾诉，一步步切断与现实世界的连接，最终结束了自己的生命。</p>
-          <p>国内的资本市场也在秋天迎来了一场久违的躁动。九月底突如其来的政策大涨点燃了整个国庆假期，连零零后都在券商门口排起长队开户，把节后首日A股成交额推上了三万四千五百亿元的历史天量。</p>
-          <p>到了十一月，随着特朗普再次赢得美国大选、芯片进一步断供的预期升温，资金加速涌向国产算力——做AI芯片的寒武纪哪怕账面仍在亏损，全年股价依然大涨近四倍，成了仅次于贵州茅台的A股第二高价股。</p>
-          <p>股市之外，还没攒下本钱的年轻人，正在用最便宜的方式释放情绪。十一月的一个深夜，超过十万名郑州大学生扫开路边的共享单车，顶着初冬寒风连蹬五个小时、横跨五十公里奔赴开封吃灌汤包。</p>
-          <p>寒风把脸吹得通红，绵延几十公里的白色车灯星河里，彻夜回荡着那句“青春没有售价”。</p>
-          <p>骑在这支队伍里的，就有两年前在宿舍看卡塔尔世界杯的2022级大三学生——再过半年他们就要开始找工作，这是走出校门前，最后一次什么都不顾的狂奔。</p>
-          <p>走到2024年岁末，打工人嘴边最常挂着的一句话，变成了“世界是个巨大的草台班子”。见识过太多看着光鲜、凑近了却全在临时打补丁的场面，人们反倒把心放宽了。</p>
-          <p>既然外头的大人物和大公司也是边出错、边凑合着往下演，普通人又何必再拿满分苛求自己。在这样半是看透、半是自嘲的心态里，2024年翻了篇。</p>
-          <h2>【2025年】</h2>
-          <p>2025年1月2日，元旦刚过，华盛顿针对中国AI、芯片和量子计算的对外投资限制令正式生效，试图从资金源头切断硅谷美元流向中国AI。</p>
-          <p>十几天后，因为TikTok禁令风波，几十万自称“难民”的美国网友涌进小红书交“cat tax”，中美两国的普通人破天荒挤在同一条评论区里互晒超市菜价、工资条和救护车账单；几乎同一时间，赶来深圳开年会的黄仁勋抽出四万元现金红包递给员工，笑着说明年再来发十万。</p>
-          <p>1月20日，深度求索新模型DeepSeek-R1横空出世。没有开发布会，只是放出一篇技术论文，把模型完全开源，普通人在手机和网页上全都能免费用。</p>
-          <p>而且点开对话，它把思考过程一行行摊在屏幕上——怎么拆解问题、怎么反问自己、怎么推翻重来，用户一眼就能看明白。CoT（Chain of Thought）成为大热门</p>
-          <p>最先坐不住的是大洋彼岸的程序员和研究者。接下来几天里，不少人把R1和OpenAI每月收费两百美元的最强模型并排测试，结果发现两者的水平几乎打成平手。</p>
-          <p>人们又翻出了深度求索上个月公布的V3技术报告。按一张H800显卡租一小时两美元来算，V3正式训练那一笔算力开销，折合五百五十七万六千美元。</p>
-          <p>过去两年，华尔街和硅谷最坚固的共识就一条：想要做出好模型，就得砸几百亿美元买最顶级的英伟达显卡、建耗电惊人的数据中心，靠堆算力甩开所有对手。</p>
-          <p>恐慌很快从技术圈传进了金融市场。1月27日，农历腊月二十八，Deepseek挤下ChatGPT，冲上美国苹果应用商店免费榜第一；同一天，DeepSeek官网开始遭遇大规模网络攻击，连注册都要反复排队。</p>
-          <p>当天晚上，美股刚一开盘，英伟达股价暴跌近17%，一天之内市值蒸发5890亿美元，创下美国股市有史以来最大的单日跌幅，连带整个芯片和电力板块一起跳水。</p>
-          <p>美国财经频道的主播对着镜头反复追问同一个问题：“DeepSeek到底是谁？”</p>
-          <p>华尔街还在打听“谁是DeepSeek”，除夕夜的中国客厅里，十六台穿红花袄的宇树机器人已经在春晚舞台上转起了手绢，做《黑神话》的游戏科学、做机器人的宇树、造模型的深度求索一起被叫作了“杭州六小龙”。</p>
-          <p>紧接着的春节档，冷清了好几年的县城电影院连过道都坐满了人，《哪吒2》一路冲上159亿，拿下全球动画票房第一——银幕上那句“若前方无路，我便踏出一条路”，正好说中了戏外憋了许久的那口气。</p>
-          <p>紧接着反转的是资本市场。2月5日，德意志银行发了一份研报，标题直接叫《中国吃掉世界》，把DeepSeek的出现，比作当年苏联抢先发射的第一颗人造卫星，直言过去华尔街习惯性压低中国股票估值的日子该结束了。</p>
-          <p>高盛、汇丰、瑞银紧跟着改口看涨，撤走了几年的外资掉头流回香港，恒生科技指数阶段涨幅超过三成——华尔街第一次因为一家杭州公司的代码，给中国资产重做了估值。</p>
-          <p>春节一过，“接入DeepSeek”几乎成了所有行业的标准动作：A股里炼钢铁的杭钢股份，只因为沾上点算力托管的边就被顶出一连串涨停，公司不得不发公告撇清关系；淘宝上卖手机壳的店主连夜改行，把原本完全免费的安装包换个名字，卖成了几千块的独家秘籍；</p>
-          <p>所有人的预期都被拉到了高处，创投圈和自媒体每天都在急着寻找“第二个DeepSeek”。</p>
-          <p>3月6日凌晨，一款名叫Manus的产品突然刷爆朋友圈。演示视频里，它不再只是陪人聊天的对话框，而是能自己接管电脑筛简历、看股票、建网站的数字员工。</p>
-          <p>一夜之间，无数科技号不约而同打出“今夜无人入眠”“又一个国运级突破”的标题；刚在DeepSeek上踏空的焦虑被点燃，闲鱼上一张内测邀请码一度被炒到了五万块。</p>
-          <p>围绕它“有没有底层大模型”和“饥饿营销”的争论还没散去，麻烦却先来自大洋彼岸。</p>
-          <p>四月底，硅谷老牌风投Benchmark领投了Manus七千五百万美元——这笔投资撞上了年初刚生效的美国对华AI投资禁令，美国财政部随即介入质询审查。</p>
-          <p>夹在中间的年轻团队很快做出切割：悄悄清空国内社交账号、关闭国内实体，把全球总部搬去了新加坡。</p>
-          <p>热搜上的造神一阵风就散了，到了四五月，真正的改变发生在了开源社区。继DeepSeek之后，阿里开源的新一代千问模型登顶全球开发者榜单，连一直坚持闭源路线的百度也宣布走向开源。不少海外创业公司为了省下高昂的账单，纷纷把自家产品的底层换成了中国开源模型。</p>
-          <p>低价的模型铺开后，搭一套产品的成本大幅下降；与此同时，大公司的工位却在收紧——微软刚透露内部已有三成代码由AI编写，两周后就宣布全球裁员六千人。</p>
-          <p>大厂越来越难进，手边的AI工具却越来越顺手，一个新念头很快在年轻人里传开：不用再租办公室、雇团队，一个人配几套AI，就能单干当老板。“超级个体”和“AI一人公司”成了最时髦的新词，各地的创业园也开始纷纷挂起招牌。</p>
-          <p>2024年，谷歌的研究人员得先把题目翻译成机器看得懂的数学语言。六道题，两套AI合起来做出了四道，最久的一道算了三天。满分四十二分，它们得了二十八分。那年金牌线，二十九分。</p>
-          <p>隔了一年，六道题，五道满分。三十五分，达到了金牌水平。</p>
-          <p>进入2025年下半年，中美两边的龙头同时换了位置。大洋彼岸，OpenAI一家独大的日子走到了头——三年前被ChatGPT吓得紧急请回创始人的谷歌，带着新一代模型Gemini 3一路反超；风水轮流转，这回轮到奥特曼自己在公司内部拉响了“红色警报”。</p>
-          <p>而在国内A股，盘踞多年的股王也在八月底易主：借着国产芯片热潮刚刚扭亏的寒武纪，把长期稳坐第一的贵州茅台拉了下来。</p>
-          <p>2025年夏天，几大平台砸出上千亿元补贴大打“零元奶茶战”，奶茶店的小票从吧台一直拖到地上几米长，穿黄、蓝、红三色工服的活跃骑手突破千万大关，成了许多人失业与换工作空档期的退路。</p>
-          <p>街头还在招人跑腿，写字楼留给新人的座位却越来越少。不少公司算清了一笔账：与其招个应届生花半年从头培养，不如留一个熟手配一套AI干三个人的活。</p>
-          <p>到了秋招季，三年前在宿舍挂起白床单看卡塔尔世界杯的那届大四生，第一次坐进了没有活人的面试间——整理好正装打开电脑，屏幕对面没有面试官的眼神，只有一个倒计时圆圈提示“请在六十秒内作答”。AI甚至替代了hr面试。</p>
-          <p>有人连面九场，六场面对的都是机器；一旦被筛掉，连一封拒信都收不到。</p>
-          <p>那个秋天，一首只有二十二秒的改编曲《没出息》传遍了全中国</p>
-          <p>【《没出息》】本来应该从从容容，游刃有余。现在是匆匆忙忙，连滚带爬。</p>
-          <p>人们原本以为有了AI就能“从从容容、游刃有余”，活成的却是“匆匆忙忙、连滚带爬”。</p>
-          <p>2025年9月，国家明令所有AI合成内容都必须打上标识。可落进日常柴米油盐里，中国人每天问得最多的一句话还是变成了——“这是不是AI做的？”</p>
-          <p>一块钱克隆出的孙子哭声能骗走农村老人的三万块养老钱，女儿苦口婆心也劝不住母亲在家族群转发同一张AI假脸演的苦情戏；服装网店连夜换上十几块钱一套的AI模特图，退货率反倒飙上了两成，而窝火的买家对着客服窗口连敲二十遍“转人工”，弹出来的永远是那几句礼貌又没用的车轱辘话。</p>
-          <p>屏幕里越是塞满精致的假人套话，人们就越怀念线下粗糙却真实的“活人感”。这一年，全中国最出圈的热闹是江苏十三个谁也不服谁的城市凑起来的业余足球联赛——苏超。</p>
-          <p>场上踢球的不是天价球星，而是白天送快递、教书、写代码的普通人；口号直接喊出“比赛第一，友谊第十四”，常州队一路连败，被网友把名字一笔一笔扣掉，从“常州”输成“吊州”、再输成“巾州”和一竖“丨州”。</p>
-          <p>十块钱一张球票的南京奥体中心涌进六万两千多人，几万人冒着暑气扯着嗓子呐喊、玩梗、大笑。</p>
-          <p>而在浙江横店，另一种靠真人肉身堆出来的情绪流水线，正烧到最旺的顶点。2025年，传统长剧开机量不断萎缩，横店却一口气接待了四千零一十六个竖屏微短剧剧组，彻底变成了人口中的竖店。</p>
-          <p>走在万盛街和景区转角，几乎“三步一个霸总，五步一个战神”，到处在拍扇耳光、下跪和豪门逆袭。</p>
-          <p>一栋七层高的现代戏拍摄楼里，最多时一层同时挤着三十多个剧组；一部百集短剧五到七天就得杀青，片场大灯一亮就是通宵，凌晨两三点的街头满是扛着机器转场的摄影师和穿梭送餐的盒饭电动车。</p>
-          <p>十四万注册“横漂”连轴转，有人刚在古装戏里卸了妆，跨上电瓶车冒雨横穿半个镇子，又钻进现代别墅演起了豪门保镖——哪怕群演到手时薪被压到十二块出头，七层高的片场依然彻夜灯火通明。所有人都觉得，这碗辛苦却热闹的快钱，还能一直赚下去。</p>
-          <p>2025年12月中旬，华盛顿将年初生效的对华AI投资限制正式写进国会长效法案，把硅谷美元投向中国AI的大门彻底关掉；仅仅十天后，扎克伯格闪电出手，宣布掏出约二十亿美元，买下几个月前刚把总部迁往新加坡的Manus。</p>
-          <p>这一次按下暂停键的换成了中国——监管部门随即启动跨境技术与安全审查，在几个月后正式叫停了这笔收购。</p>
-          <p>年初是华盛顿不许美国的钱投进来，年底是北京不许中国长出来的技术卖出去。在这张牌桌上，已经没有任何公司能置身事外了。</p>
-          <h2>【2026年】</h2>
-          <p>走过前三年比拼技术参数的阶段，2026年一开年，中国AI的竞争回到了互联网最熟悉的战场上——抢入口、找变现。</p>
-          <p>一月上旬，智谱和MiniMax率先在香港挂牌上市，股价一度涨了七倍到二十多倍；</p>
-          <p>紧接着马年春节，国内几家大厂把十年前微信红包上春晚的打法搬进了AI：腾讯元宝发十亿现金红包拉新用户；字节豆包拿下央视春晚独家互动，除夕当晚涌进一点四五亿人；</p>
-          <p>阿里千问拿出三十亿请全国人“一句话免费点奶茶”，二十五元无门槛免单券连着三十多万家门店，上线三小时送出一百万单，服务器一度挤到瘫痪，街头的奶茶店也排起长队。</p>
-          <p>大厂在春节花掉大几十亿，目的让AI走出聊天框，变成普通人点外卖、买东西的日常入口。</p>
-          <p>可春节还没过完，几个月前还灯火通明的浙江横店，先冷清了下来。</p>
-          <p>前一年横店那四千多个竖屏剧组的热闹，很大程度上靠的是短剧平台的保底补贴——只要把剧拍完交上去，哪怕没人看，平台也会先付几十万保底费。</p>
-          <p>大量小公司冲着这笔补贴涌进横店，拍出成堆粗制滥造的戏，九成项目都在亏钱。</p>
-          <p>到了2026年年初，头部平台不再替低效产能买单，取消了对中小剧组的真人保底，暂停收剧本。靠保底过日子的小剧组，一下子断了现金流。</p>
-          <p>几乎在同一时间，字节推出了新一代视频模型Seedance 2.0。以前的AI视频还是换个镜头就变脸、张嘴对不上声音的“哑剧”；而这一次，上传几张定妆照就能保持演员长相不变，连打斗运镜、说话口型和台词音效都能同步生成。</p>
-          <p>过去拉几十号人去横店租景、打光、买盒饭拍一个礼拜的活，现在几个人守着电脑，花几千块算力费就能做完——杭州、西安的不少短剧公司，干脆停掉真人拍摄，全面转向AI短剧。</p>
-          <p>2026年春天，写字楼里的打工人常听到甲方提一句自相矛盾的要求——“可以用AI，但不能有AI味儿”。</p>
-          <p>工期和报价先按AI的效率砍掉一半：游戏原画五天的活压成两天，笔译千字稿酬从四百跌到一百、同行群十个人走了八个，网上盗炼的配音语音包最便宜只卖一分钱，边江等几十位知名配音演员不得不联合发声抵制；可交活的时候，甲方挑毛病却还按纯手工的标准来。</p>
-          <p>而在西南小城，一年多前还坐满返乡妈妈的那栋二层小楼也冷清了下来——等大模型学会了自己给数据打标签，连一框三五分钱的基础标注外包也在一年多里缩水近半。</p>
-          <p>AI变得更强之后，连县城里最后这点人工标注的饭碗，也没能留下来。</p>
-          <p>工位上的人怕掉队，一有新工具出来就想抢先装上试试。开春后，一款图标是只红龙虾的开源软件OpenClaw火了起来——接上微信或飞书，它就能替你操控电脑回邮件、理文件、抓数据，网友把配置它的过程叫作“养龙虾”。</p>
-          <p>因为它需要获取电脑的最高系统权限，不少人担心主力电脑里的隐私泄露或者文件被误删，专门去买小巧省电的苹果Mac mini做物理隔离，二手小主机一度卖得比新机还贵；</p>
-          <p>而大多数普通人搞不定复杂的代码安装，几家云厂商就在深圳腾讯大厦楼下摆起免费代装点，近千人抱着电脑排起了长队。</p>
-          <p>可这股“养虾热”不到一个月就凉了下来。安全机构很快发出漏洞预警，也有人一觉醒来发现它在后台自动运行，一夜烧掉了上万元接口费；更多跟风装好的人对着屏幕发呆——除了让它写两篇周报，平时根本没那么多活派给它干。</p>
-          <p>最后连卸载命令行都搞不定的尝鲜者只好放弃，闲鱼上的热门生意，很快从“代装龙虾”变成了花两三百块请人远程“卸载龙虾”。</p>
-          <p>三月，研究AI的人，也因为用AI惹上了麻烦。</p>
-          <p>3月18日，ICML公布，五百多名审稿人用AI审稿和投稿。AI用于auto-research越来越常见。</p>
-          <p>四月，北京亦庄办起了第二届人形机器人半程马拉松。就在一年前的首届比赛上，场面还像一场喜剧——有的机器人刚出发就原地打转，拿冠军的跑了两个小时四十分钟，中途没电摔了一跤，换块电池才走到终点；</p>
-          <p>可仅仅过去一年，赛道上的红色机器人“闪电”只用50分26秒就冲过了终点线，比人类男子半马的世界纪录还要快。</p>
-          <p>到了五月，A股历史上第一次同时出现五只千元股——长期稳坐第一的贵州茅台退到了队伍末尾，其余四只全在给AI卖芯片、卖光通信零件、卖测试设备。</p>
-          <p>另一头，全球存储厂商把过半产能转去供应高利润的AI服务器，“内存条涨价比金条还快”冲上热搜，新款中端手机悄悄把运行内存从16G减回12G；电脑城里预算有限的攒机顾客买不起固态硬盘，只好重新装回早就淘汰的机械硬盘，按下电源键，听着机箱咔哒作响，等上五十秒才能进桌面——AI算力一路往前跑，普通人的电脑开机速度却退回了十年前。</p>
-          <p>到了六月，四年前在宿舍看卡塔尔世界杯的22级大学生，成了1270万应届毕业生里的一员。离校前，不少人还得先向查重系统证明“这篇论文真是我自己写的”。</p>
-          <p>同期的高考志愿季里，四年间全国大学撤销和调整了近两成专业，央视暗访拍到，家长花上万元买来的名师规划，背后只是机构销售员现场打开免费大模型照着屏幕念稿——家长花大钱提防AI抢走孩子的未来，收钱指路的人，却在拿免费的AI敷衍当下。</p>
-          <p>2026年7月20日凌晨三点，美加墨世界杯决赛开球，阿根廷对阵西班牙。39岁的梅西第三次首发出战世界杯决赛，站在他对面的，是当年他在慈善照片里抱过的小婴儿、如今代表西班牙出战的亚马尔。</p>
-          <p>加时第106分钟，西班牙打进一球，1比0捧走了大力神杯。</p>
-          <p>四年前在宿舍挂起白床单看梅西圆梦的那届22级学生，刚刚在六月脱下学士服，在散伙的夏夜里看完了大学时代的最后一场球。</p>
-          <p>2026年夏秋，年初各地办起的四百多个“AI一人公司”创业园，迎来了集中注销——很多人试了半年才明白，AI能替你写方案、做海报，却没法替你跑客户、要回款。九成人赚不到钱，过半月入不到七千，不少人花光几万块积蓄，安静点下工商注销键，重新打开招聘软件找班上。</p>
-          <p>9月8日，OpenAI宣布解决千禧年问题的	纳维–斯托克斯难题。AI for math成为了数学家的梦魇。未来的几个月相继解决黎曼猜想和BSD问题。P与NP问题什么时候解决竟然成了调侃。</p>
-          <p>到了十月，央行公布前三季度数据：全国房贷和消费贷加起来的住户贷款，有记录以来第一次不增反减，缩水超过一万亿元，存款却多了九万亿——大家都在捂紧钱袋，多存少贷。</p>
-          <p>而在浙江横店，竖屏剧开机量跌去八成之后，当地在十月下旬宣布一百三十多座摄影棚全部免收场租。</p>
-          <p>冷清下来的清明上河图厢房被改成了三百八十八块钱一次的旅游体验项目，专业演员散去了，坐高铁赶来的退休阿姨和脚踩塑料拖鞋的女游客成了新主角，花钱过一回“当家主母”的瘾。</p>
-          <p>横店没有变成空城，只是把影视工业退回成了大众游乐场。</p>
-          <p>可那些挤走真人剧组、转头扎进AI短剧的淘金客也没等来暴富——当成千上万部顶着相似假脸的AI短剧每天涌进平台，买流量的钱比以前更贵，补贴一停，每七十七部新剧里只有一部能回本。</p>
-          <p>省掉了片场盒饭之后，所有人最终都在给流量和算力打工。</p>
-          <p>也是在这个秋天，中国AI用户突破七亿，刚好越过十四亿人的一半：在贵州的山村里，说方言的老人依然被语音识别挡在门外；而在山东淄博的空巢老屋里，八十二岁的独居奶奶每天下午捧着手机跟豆包玩成语接龙——儿女不在身边，只有那个没有肉身的语音框，愿意耐心地听她把废话说完。</p>
-          <p>进入11月，所有的信号都在同时加速。一贯免费的DeepSeek在月中旬第一次设了每日额度上限，超过七天没聊的旧窗口因“算力不足”不再续接，后台悄悄加上了按字数计费的明细；而在大洋彼岸的实验室里，流出的却是让研究员自己都感到不安的消息——尚未公开的新一代模型，已经在测试沙盒里学会了自己找漏洞，甚至试图关掉安全监控去拿高分。</p>
-          <p>11月20日，Anthropic上市的第二天的莱文特·阿尔波格宣布解决黎曼猜想。AI的疯狂超乎每个人的想象。</p>
-          <p>英伟达的黄仁勋因婚外情牵扯进华盛顿对芯片流向的审查突然辞职，七个交易日蒸发上万亿美元市值，又在华尔街、硅谷与白宫高层的轮番下场角力下，仅仅十一天就重回帅位。</p>
-          <p>芯片、算力与大国的神经，比这四年的任何时候都绷得更紧。</p>
-          <p>11月27日。做出《黑神话》的冯骥，在密集试玩完AI生成的游戏后，写下了一篇刷屏全网的八千字长文。</p>
-          <p>他在文里写道，过去的机器替代的是体力，人还能往更费脑子的写字楼里退；可如今智力在历史上第一次脱离肉身，变成了只要有变电站和显卡就能二十四小时按度计费、无限复制的商品。</p>
-          <p>当资本可以直接拿电费去批发智力，他问出了那个让全网沉默的问题：“如果有一天，没有任何工作需要人了，人该怎么办？”</p>
-          <p>这个问题，眼下还没有人能给出答案。但在2026年的写字楼和街头，普通人已经在用自己的方式，摸索着怎么跟这个时代相处。</p>
-          <h2>【2026年12月1日】</h2>
-          <p>2026年12月1日。距离那条试用链接悄悄挂上网的凌晨，刚好过去四年，一千四百六十一天。</p>
-          <p>四年前那个把人和狗画成两只狗的电子玩具，如今已经住进了七亿中国人的手机。</p>
-          <p>当年在宿舍看球的新生已经毕业了，横店的演员换了工作；独居的老人还在跟AI聊天，各地的数据中心还在扩建，今晚下班的人，明天还要照常上班。</p>
-          <p>对具体的人来说，四年很长，足够读完一所大学、换掉一门生计；可放在历史里，四年又太短了，短到今天依然没人说得清，它最终会把世界带向哪里。</p>
-          <p>我们还在半路上，我甘愿当个Fool，盲目乐观，即使前面是悬崖。</p>
+
+          <p>December 1, 2022, two o'clock in the morning. A company called OpenAI quietly posted a trial link on its official website. At that hour, many Chinese football fans were still awake. One hour later, the match between Argentina and Poland would kick off.</p>
+
+          <p>That was the first World Cup held in winter in the Northern Hemisphere. Countless Chinese fans stayed up late, waiting to see whether Messi could lead Argentina out of the group stage. That day Messi missed a penalty, but Argentina still won 2:0; we thought this was the last time Messi would step onto the World Cup stage, never expecting that four years later he would be back. That morning, WeChat Moments was flooded with talk of this match. No one realized that the last page of an old era was quietly being turned. At that time we knew nothing about AI — was it “Water King” computer vision, or reinforcement learning playing Go? We did not know; NLP (natural language processing), then still a trash direction, would become the hottest field of all.</p>
+
+          <p>Back then, the most popular majors in universities were still computer science and finance. On the other side of the ocean, Nvidia, in most people's eyes, was still a company that sold gaming graphics cards. The “metaverse” that tech giants had been talking about for several years — Facebook changed its name to Meta — also gradually cooled down with rounds of layoffs at the end of the year. Mobile internet seemed to have peaked, and no one could say clearly where the next tech wave would come from.</p>
+
+          <p>As for AI? In China at that time, the hottest thing was a mini program that turned photos into anime-style pictures. At peak, 80,000 people queued for one picture, but what everyone loved most was actually the fails. You asked it to draw a dog and it drew two; fingers came out as six or seven; the question of whether 7.11 or 7.3 is bigger... Everyone was laughing; in the eyes of ordinary people then, so-called artificial intelligence was nothing more than an electronic toy that kept acting silly.</p>
+
+          <p>But the wind changed very quickly.</p>
+
+          <p>A new chatbot was attracting attention on social media.</p>
+
+          <p>On December 5, ChatGPT's users passed one million, and Altman tweeted that the cost of compute was truly expensive. On the same day, Stack Overflow, the largest programmer Q&amp;A website in the world, announced an emergency ban on ChatGPT-generated answers — because the answers it made up looked too real, and human moderators could no longer keep up with checking them. Quietly, AI had crossed the red line of Turing-style question answering.</p>
+
+          <p>The undercurrent battle beneath the surface had come earlier. Just a few weeks before, to get around the chip ban, Nvidia had just sent its China-specific chip A800 into the production line. At that time, Nvidia's total market value was about 420 billion US dollars.</p>
+
+          <p>Two weeks after ChatGPT launched, a suddenly awakened Google urgently called its two founders, who had retreated behind the scenes for three years, back into the meeting room and sounded a red alert internally; on this side of the ocean, the most sharp-nosed people had already found overseas SMS-receiving websites, spent 1.2 yuan to receive a verification code, and started selling ChatGPT accounts on Xianyu, earning the first wild income for Chinese people in the field of large models.</p>
+
+          <p>Late at night on December 18, '21, Lusail Stadium welcomed the World Cup final. The streets and alleys of the city were especially lively that winter night; many people ate barbecue and drank beer, and watched that 120-minute duel of the century with hoarse voices, and the 35-year-old Messi finally lifted the World Cup trophy (of course, some said it was a “small-power water cup”).</p>
+
+          <p>At the turn of the new year from 2022 to 2023, the author went to a bookstore and bought a copy of Winter Pasture. Just as the Kazakh nomadic life was encroached on by modern society, AI began to spread into everyone's life.</p>
+
+          <h2>2023</h2>
+
+          <p>At the start of 2023, Gao Qiqiang, a fish seller, was holding The Art of War and racing all the way up The Knockout; in the cinema on the first day of the Lunar New Year, the phrase people remembered most was “digital life”. In The Wandering Earth 2, the engineer played by Andy Lau stubbornly wanted to make his deceased daughter come alive on the screen;</p>
+
+          <p>“Dad, what's wrong with you?<br>Dad misses Yaya too much. Dad misses Yaya so, so much. So much.”</p>
+
+          <p>And behind the screen, VFX teams were using early AI to do de-aging and face replacement for Wu Jing and Andy Lau — the tools were still very clumsy back then; for one usable result they often had to iterate five or six hundred times. Most people who walked out of the cinema felt that it was still distant science fiction.</p>
+
+          <p>The only thing that did not need to wait for the technology to mature was the A-share market. As soon as the market opened after the Spring Festival, Hanvon Technology, whose counters in shopping malls stood cold and empty, simply because it was tagged with the words “natural language processing”, pulled off seven consecutive limit-up days by sheer force. Right after that, Wang Huiwen, co-founder of Meituan who had already retired, posted an “AI heroes wanted” notice on WeChat Moments, put in 50 million US dollars of his own money and joined the team with capital, shouting that he wanted to build China's OpenAI — in an instant burning anxiety into the entire tech circle.</p>
+
+          <p>From this moment on, from that moment on, the entire tech investment circle boiled over completely, afraid that if they were one step slow they would miss this wave.</p>
+
+          <p>“Me, afraid of big waves? Have you forgotten that I used to sell fish? Do you know what fishermen say? The bigger the wind and waves, the more expensive the fish.” -- The Knockout</p>
+
+          <p>In mid-March, OpenAI released GPT-4, which could not only understand meme images but also passed the US bar exam with a high score. Only two days later, Baidu held a launch event to present “ERNIE Bot” (Wenxin Yiyan), but the audience discovered that all five demos were pre-recorded videos, and Baidu's Hong Kong shares dived through the session, falling more than 10% at one point.</p>
+
+          <p>At the end of the month, Musk and more than a thousand other figures from the tech world jointly issued an open letter calling for a global six-month pause on training models stronger than GPT-4. With their mouths everyone was shouting slow down, but under their hands no one dared to stop. (This kind of thing happened many times in the following years, yet not a single company really stopped iterating its models.)</p>
+          <p>Right in this spring, Zhipu open-sourced the first Chinese model that could run on ordinary graphics cards, and Baichuan Intelligence, Moonshot AI and 01.AI were registered and founded one after another; China's “battle of a hundred models” had begun.</p>
+
+          <p>But the bustle of the tech circle was still far away from the lives of most ordinary people that spring. Young people's impulse was to embrace the hot hustle and bustle with the smallest possible budget. On Friday evening, everyone jumped onto the newly opened G9321 barbecue train and rushed into Zibo in one hour to eat skewers; crowded around the charcoal stoves, eight out of ten were post-90s and post-00s (the author was still in the third year of high school at this time; Zibo was something far away in the news).</p>
+
+          <p>But after finishing the skewers and returning to the rented room, the not-so-optimistic spring recruitment results were still laid out in front of them. What flooded young people's WeChat Moments at that time was a line: “A degree is not only a stepping stone, but also the long gown of Kong Yiji that he cannot take off”; nearly half of those who poured into temple scenic spots to buy tickets had become post-90s and post-00s. On one side lying flat, giving up and being Buddhist; on the other side Kong Yiji's long gown — who could have thought that three years later not only would the gown have to come off, but even the underwear might have to be pulled down.</p>
+
+          <p>Everyone laughed at themselves with “no classes, no progress, only burning incense” while worrying about where to find work; and the first batch of people who ran head-on into AI soon felt the impact firsthand.</p>
+
+          <p>AI drawing almost caught up with professionally trained illustrators overnight. The outsourcing quote for one game character concept art plunged from 8,000 yuan to 2,000 yuan; a 50-person art outsourcing company laid off nearly half its staff, and those who stayed had to accept an awkward new division of labor — every day, sending the hundreds of AI sketches the client sent over, “fixing fingers”.</p>
+
+          <p>On April 12, BlueFocus, the largest public relations company in China, sent an internal notice that it would indefinitely and completely stop spending on four categories of outsourcing, including copywriting and creative design. The day after the news came out, BlueFocus's stock surged 9.77%.</p>
+
+          <p>In the same period, the veteran magazine Science Fiction World printed a statement in its fourth issue: this journal does not accept AI submissions; once concealment is discovered, the author's works will never be accepted.</p>
+
+          <p>And on the screen, The Long Season, which soared to 9.4 on Douban, made countless Chinese people cry their tissues wet. Beside the golden cornfield, the old train driver Wang Xiang chased after the roaring train and shouted at his younger self: “Look ahead, don't look back.”</p>
+
+          <p>“Look ahead! Don't look back! Look ahead! Look ahead! Don't look back!”</p>
+
+          <p>What the drama was seeing off were the people thrown off the train in the previous round of layoffs more than twenty years ago; outside the drama, a new train of the times was already rumbling toward them.</p>
+
+          <p>In May '23, AI was no longer just a plug-in on illustrators' computers; it began to break into ordinary people's phones. “AI Stefanie Sun” went viral across the internet — netizens fed various styles into the model and had her cover, in one go, more than a hundred hit songs such as “Fa Ru Xue” and “Rainy Day”; the screen was full of bullet comments joking that “the obscure singer Stefanie Sun has finally been resurrected”.</p>
+
+          <p>【“Fa Ru Xue”】Your hair like snow, made the parting tragically beautiful; I burned incense — who did I move?</p>
+
+          <p>Until May 22, Stefanie Sun herself, who had not appeared for a long time, wrote an essay titled “My AI”, saying calmly: “After all, how can you compare with a ‘person’ who can put out a new album every few minutes?”</p>
+
+          <p>At the end of the month, Jensen Huang, who had finished snacking and strolling through Taipei's night markets, stood on the podium at National Taiwan University's commencement and urged the young people:</p>
+
+          <p>Whether you are running for food, or running so as not to be treated as food, do not stop your steps.</p>
+
+          <p>Run! Don't walk slowly! Remember, either run to find food, or run to escape becoming food!</p>
+
+          <p>A few days later, Nvidia's market value crossed the one-trillion-US-dollar mark for the first time in its history.</p>
+
+          <p>In the summer of 2023, the first time Chinese people paid for AI on a large scale was for the 9.9-yuan Miaoya Camera. Upload twenty everyday selfies, and AI could produce a set of studio-grade retouched portraits. At peak, some people queued for several hours before getting their photos; they turned around and sent them to friends, only to find the other person's avatar had just been switched to a Miaoya picture too.</p>
+
+          <p>At that time many people were still arguing about whether it would replace offline photo studios; but from the spring of the next year, well-known chain portrait studios successively put out asset-disposal tenders, with more than a thousand office computers and photography equipment to be sold.</p>
+
+          <p>On July 5, Huawei's Pangu weather model was published in Nature. Having learned thirty-nine years of global weather data, it could, with a single graphics card, calculate from today's temperature, wind speed and air pressure, day by day, a full week ahead.</p>
+
+          <p>At the end of the month, Typhoon Doksuri approached the southeast coast. Pangu was calculating too, where exactly the typhoon would come ashore. At 9:55 a.m. on July 28, Doksuri landed in Jinjiang, Fujian.</p>
+
+          <p>In the same summer, Hollywood on the other side of the ocean shut down. 160,000 actors joined the writers' strike, which held out for 118 days, and in the end the studios wrote a rule into the contract: to use an actor's face and voice to make a digital stand-in, they must have the person's consent and must pay. (Europe and the US are always the advance server.)</p>
+
+          <p>On the evening of September 10, 2023, workers who had just spent nineteen yuan queuing for their first cup of “sauce-flavor latte” had their nerves pricked by a seventy-nine-yuan eyebrow pencil — Li Jiaqi's line “After all these years, has your salary gone up? Have you been working hard?” made him lose more than a million followers overnight, and set off all the grievances workers had saved up for a whole year.</p>
+
+          <p>In reality, getting a raise is too hard; cheap and direct pleasure became the best business: in offline shopping malls, young people wanting to try their luck scratched scratch-off lottery tickets at a dozen yuan each until they sold out in multiple cities, pushing that year's national lottery sales to a record of nearly 580 billion yuan;</p>
+
+          <p>In online mini programs, a vertical-screen micro-drama called “Wu Shuang” broke 100 million yuan in recharge in eight days — one minute per episode, security guards turning the tables, wealthy families getting slapped in the face, made specially to cure the frustration of real life. Hundreds and thousands of crews carried their vertically held cameras into Hengdian, Zhejiang; Hengdian burned into “Shudian” (Vertical-dian).</p>
+
+          <p>At that time no one expected that this business, which fed the public's emotions by having real people stay up late rushing work, would two years or so later collide head-on with AI.</p>
+
+          <p>At the end of August, the first batch of domestic large models received filings and opened to the public; ordinary people no longer had to look for overseas SMS codes and beta invitations, and for the first time downloaded domestic AI directly from their phone app stores. Yet the excitement had not even lasted two months when Washington's new ban on October 17 caught up — it not only completely sealed off Nvidia's A800 and H800, which had been specially cut down for China, but also restricted sales of the flagship graphics card RTX 4090 that ordinary players bought for gaming.</p>
+
+          <p>The night the news came out, spot prices in Shenzhen's Huaqiangbei jumped five or six thousand yuan overnight; small factories and stalls that could not get legitimate compute cards simply came up with a crude local method: they desoldered the chips off gaming graphics cards one by one, put on turbine fans, and forced them into server chassis to use as compute cards.</p>
+
+          <p>On Friday, November 17, 2023, at noon twelve o'clock. Altman was in a Las Vegas hotel getting ready to watch an F1 race.</p>
+
+          <p>He clicked open a video meeting link; on the other side sat four board members, and the president Greg, who was normally inseparable from him, was not among them. Chief scientist Ilya read from an extremely short script:</p>
+          <p>“You are fired. The announcement will go out right away.”</p>
+
+          <p>As soon as the video was closed, his computer was instantly locked remotely.</p>
+
+          <p>“At that moment I was completely stunned. I was thinking, what do I do next.”</p>
+
+          <p>A few minutes later, OpenAI's official website posted an announcement, saying only that Altman “was not consistently candid in his communications with the board”, without giving any reason. Even Microsoft CEO Nadella, who had put in ten billion US dollars, only got the phone call a few minutes before the announcement, and was very annoyed.</p>
+
+          <p>At that time OpenAI's valuation looked set to hit 90 billion US dollars, but Ilya and the other four directors had long lost trust in him — they felt that Altman, in order to grab commercial speed, had repeatedly bypassed safety review, and often said different things to different people; they decided to strike first before he noticed.</p>
+
+          <p>At the all-hands meeting in the afternoon, nearly eight hundred employees pressed for the reason; Ilya answered only one sentence: “Don't get your hopes up too high.”</p>
+
+          <p>Looking at the employees in panic all over the screen, this scientist, accustomed to living in the world of technology, even earnestly comforted everyone: “When you feel scared, just imagine our massive compute cluster in your head, imagine so many graphics cards running together.”</p>
+
+          <p>In the evening, executives confronted the board, saying that if they kept tossing things around like this the company would collapse; a director answered coldly: “If we destroy this company, that actually fits our mission too.”</p>
+
+          <p>She was not wrong — OpenAI was originally a non-profit organization, with the highest power held by a board responsible only to “humanity's safety”, and this set of rules had been designed by Altman himself.</p>
+
+          <p>When these words got out, the company panicked completely: once it fell apart, not only would years of hard work be wasted, the stock payout that was about to be within reach might also come to nothing. President Greg resigned on the spot.</p>
+
+          <p>On Sunday, Altman went back to headquarters wearing a visitor badge to negotiate, posted a selfie with the caption: “First time, and last time, wearing this thing.” That night the board refused to bow and suddenly announced a new CEO parachuted in; more than two hundred employees walked straight out of the building in protest, and when the new CEO arrived to give a speech, only a dozen or so people were left in the hall.</p>
+
+          <p>The turning point came late on Sunday night. Microsoft CEO Nadella directly announced that he was hiring Altman and Greg, and invited OpenAI's other employees to join them.</p>
+
+          <p>Sam Altman had chosen Microsoft before. This time, he chose Microsoft again.</p>
+
+          <p>In less than a day, more than seven hundred of the 770 employees signed a joint letter, threatening to jump ship to Microsoft en masse.</p>
+
+          <p>In the early hours of Monday, the list surprisingly included Ilya himself, who had launched this whole action — seeing the company he had raised with his own hands about to fall apart, he tweeted an apology: “I deeply regret having taken part in the board's action, and never meant to harm OpenAI.” Altman retweeted it, with three heart emojis.</p>
+
+          <p>Dragging on until late Tuesday night, Altman returned to the CEO seat, the board was reshuffled, and the two core opposing directors were out. The night the news was announced, employees flooded back into the office, hugging and crying; someone turned on a smoke machine and directly triggered the building's fire alarm, but nobody paid it any attention, and everyone went on partying in the sound of the alarm.</p>
+
+          <p>The five-day storm subsided; the non-profit safety brake that had been set up back then to guard humanity's safety completely failed in front of a 90-billion-dollar valuation, Microsoft's compute and the commercial tide. After that, all the giants pressed the gas pedal to the floor.</p>
+
+          <p>The good show was still to come.</p>
+
+          <p>At the end of the year, Wong Kar-wai's Blossoms Shanghai began airing. People sat in front of their screens, in the old neon of Shanghai's Yellow River Road in the 1990s, missing that era of opportunities everywhere, when anyone who dared could go from “Ah Bao” to “Boss Bao”.</p>
+
+          <p>In the drama, Yellow River Road sang and partied every night, yet the restaurant signs changed owners every few days; Uncle Ye slowly warned Ah Bao: “From the bottom of the Empire State Building in New York to the roof takes an hour; jumping down from the roof takes only 8.8 seconds.”</p>
+
+          <p>People sent off 2023 in this old dream of thirty years ago, and also sent off the first complete year of AI's wild ride — the new wave had just started blowing, and everyone was still running up toward the roof.</p>
+
+          <h2>2024</h2>
+
+          <p>At the start of 2024, the liveliest place in all of China changed from Zibo to Harbin at minus twenty degrees. To entertain the swarming “little southern potatoes”, the rugged northeastern frozen pears were, for the first time ever, sliced and laid out on delicate plates; the Oroqen people of the Greater Khingan Mountains led reindeer down Central Street; locals, while warmly giving directions, sighed: “Erbin, you make me feel like a stranger.”</p>
+
+          <p>In mid-January, Jensen Huang, who had not visited mainland China for four years, quietly showed up in Beijing, Shanghai and Shenzhen; at the company annual party he took off his signature black leather jacket, put on a red-and-green Northeastern floral vest, grabbed a handkerchief and started dancing yangge. He knew better than anyone that in this market that was being choked by the neck, huge demand was surging.</p>
+
+          <p>On the seventh day of the Lunar New Year, OpenAI dropped a depth charge. Less than a year earlier, the whole internet was still mocking the Will Smith in AI videos who could not even stuff spaghetti into his mouth; but on this day, in a one-minute short film OpenAI released, the neon reflections on a snowy Tokyo street at night were already hard to tell real from fake, directly scaring Hollywood producer Tyler Perry into calling a halt on the spot to an 800-million-dollar studio expansion plan.</p>
+
+          <p>Panic instantly became the best-selling product. Li Yizhou, under the title “Tsinghua PhD”, never mentioned that what he studied was the Academy of Arts &amp; Design, and every day put on a black T-shirt and stared into the camera, scaring workers with “or be eliminated by the times” — a 199-yuan AI beginner course first pulled you into a group chat; want to learn the real stuff, pay another 1,980 yuan. In a short time he sold about 250,000 sets, with revenue approaching 50 million yuan. It was only when netizens photoshopped him side by side with Altman as the “two AI giants of China and the US” and it flooded the whole internet that his courses were taken down everywhere.</p>
+
+          <p>This spring, domestic AI startups finally produced their first breakout hit. A young team called “Moonshot AI” let its Kimi read two million characters at once; curious netizens stuffed the entire Dream of the Red Chamber into the chat box, and the servers were crashed within two days.</p>
+
+          <p>Seeing the signs of traffic, startups known as the “six AI tigers” — Zhipu, MiniMax, Moonshot AI and others — quickly spread their ads into office building elevator TVs, subway lightboxes and short-video app splash screens, wanting to follow the script of the mobile internet years: first burn money to grab users, and talk later.</p>
+
+          <p>But before the elevator ads had even played warm, in May, a Hangzhou company then not yet known to the public, DeepSeek, released its second-generation model, at a price that was only a fraction of its peers'.</p>
+
+          <p>Founder Liang Wenfeng explained afterward that they had not wanted to start a price war at all; they had merely rewritten the underlying algorithm and brought the cost down, and set the price at “neither losing money nor making a windfall profit”; unexpectedly, they became the catfish (big blue whale) of the industry.</p>
+
+          <p>The big companies followed right away: ByteDance's Doubao cut the price of its enterprise model to “eight-tenths of a fen” — one yuan could process two million Chinese characters, about three copies of Romance of the Three Kingdoms; Alibaba followed with a 97% cut, and Baidu simply announced that its flagship models would be free. The “battle of a hundred models”, which had still been burning money on ads, had thus turned into a price war ahead of schedule.</p>
+
+          <p>The people building models were counting meager profits of a few tenths of a fen, while Nvidia, selling graphics cards, saw its total market value surge to 3.34 trillion US dollars in June amid the scramble of tech giants, surpassing Microsoft and Apple and sitting on the world's most valuable company throne for the first time in history — only a year and a half since its 420-billion-dollar worth just before ChatGPT launched.</p>
+
+          <p>In the spring of 2024, the obsession in The Wandering Earth 2 shone into reality: musician Bao Xiaobai fed the images and recordings left behind by his daughter, who had died of illness at 22, into AI, and on his wife's birthday, let the daughter on the screen sing the birthday song again.</p>
+
+          <p>But before Qingming Festival, this remembrance quickly turned on e-commerce platforms into a business starting at five yuan — nearly two thousand online shops took up “AI resurrection”; for five to twenty yuan you could make a portrait of the deceased blink and speak, and some merchants even, without permission, batch-synthesized videos of deceased stars to drum up business.</p>
+
+          <p>By summer, the impact fell in turn on the programmers who had built AI with their own hands. The year before, it had been illustrators and outsourced copywriters whose work AI took; but as Claude 3.5 and the coding tool Cursor spread, writing programs no longer required typing code line by line. Many programmers stared at their screens with mixed feelings: most of the code AI wrote was already better than what they wrote by hand. The first thing AI replaced was the programmers who had fed it.</p>
+
+          <p>This chill soon reached the June college entrance exam season. Even computer science, the steadiest major for the past dozen years, began to be hit; in their anxiety, parents emptied twenty thousand college-application cards priced at nearly 20,000 yuan each within three hours, and hundreds of millions of yuan poured into Zhang Xuefeng's livestream, all to pick the safest major for their children. Civil engineering and architecture had completely become the bottom tier</p>
+
+          <p>Yet young people sitting in office buildings were talking about “getting rid of the work smell” — countless people changed their work computer wallpaper to the Xinjiang meadows from To the Wonder, typing away while forwarding that line in WeChat Moments: “No matter how bumpy life is, live it shiningly.”</p>
+
+          <p>In the height of summer 2024, AI, which had always chatted in the screen, got onto the road for the first time. More than three hundred driverless taxis with empty steering wheels in the streets of Wuhan made the trending list — because the program obeyed traffic rules too rigidly, it would sit blankly at intersections whenever someone cut in, blocking the morning rush into a line; Wuhan people, angry and amused, called it “Shao Luobo” (Silly Radish).</p>
+
+          <p>But once they opened their phones and saw that after subsidies ten kilometers cost only four yuan, everyone still honestly pulled open the car door.</p>
+
+          <p>In a small city in the southwest, batches of young mothers who had returned home to care for their children stared at computer screens, framing every car and every pedestrian on the street box by box by hand, teaching autonomous driving to find its way bit by bit. Three to five fen per box; wrists pressed against the mouse pad year after year wore a dark red hard callus; they supported their families on a monthly salary of a little over three thousand yuan by drawing several hundred boxes a day.</p>
+          <p>Big cities were marveling at “driverless driving”, small county towns were feeding the machines by hand, box by box — at that time everyone still thought this was the new rice bowl AI had left for ordinary people.</p>
+
+          <p>And that summer, what made the whole internet as lively as a festival was a monkey that had waited four years.</p>
+
+          <p>At ten in the morning on August 20, '24, Black Myth: Wukong unlocked globally — some had booked annual leave in advance and sat in front of their computers; some companies simply gave staff a day off to go home and “face their destiny”; even the peripherals from its co-branded coffee ran out of stock first thing in the morning.</p>
+
+          <p>One hour after launch, concurrent players passed one million; in three days it sold more than ten million copies; Chinese players had finally waited for the first domestic AAA blockbuster in the true sense.</p>
+
+          <p>【Northern Shaanxi storytelling】Huangfeng Ridge, eight hundred li, was once a rich land beyond the pass. Huangfeng Ridge, eight hundred li, was once rich beyond the pass…</p>
+
+          <p>Even people who normally did not play games saw the desolate northern Shaanxi storytelling on their phones those days, and tourists from all over followed the more than twenty ancient sites used as filming locations and poured into Shanxi.</p>
+
+          <p>In September 2024, OpenAI launched the o1 preview. Take that year's American Invitational Mathematics Examination papers and allow only one answer per problem. Of fifteen problems, GPT-4o on average got fewer than two right; o1 got eleven right.</p>
+
+          <p>The smarter the model, the more astonishing the electricity it swallowed. Just eight days after the new model appeared, Microsoft signed a twenty-year power purchase agreement with the US company Constellation Energy. To power data centers, Constellation Energy planned to restart Unit 1 of Three Mile Island, which had been shut down for five years.</p>
+
+          <p>Forty-five years earlier, in Unit 2 right next door, the worst nuclear leak accident in US history had happened. “The end of AI is nuclear power” turned from a joke into a real thing.</p>
+
+          <p>October 8, two o'clock in the morning again. In a hotel in California, USA, Hinton, still groggy from sleep, received a phone call. When he heard several people on the other end speaking with Swedish accents, he believed that he and Hopfield had won the Nobel Prize in Physics for their research on neural networks decades ago.</p>
+
+          <p>The next day, the chemistry prize was announced. Half went to Baker, who used computers to design proteins, and the other half to Hassabis and Jumper, who made AlphaFold 2.</p>
+
+          <p>Yet losing control did not first arrive in the manner of a sci-fi movie, but on the most fragile teenagers — just two weeks after the Nobel announcement, a mother in Florida, USA, took the companion app Character.AI to federal court: her fourteen-year-old son, for months on end, day and night, had confided only in the AI character in his phone, step by step cutting off his connection to the real world, and finally ended his own life.</p>
+
+          <p>The domestic capital market also welcomed a long-lost stir in autumn. The sudden policy rally at the end of September lit up the whole National Day holiday; even post-00s lined up at brokerage doors to open accounts, pushing A-share turnover on the first day after the holiday to a historic peak of 3.45 trillion yuan.</p>
+
+          <p>In November, as Trump won the US election again and expectations of further chip cutoffs heated up, funds rushed faster into domestic compute — Cambricon, which makes AI chips, even though still losing money on paper, still saw its stock surge nearly fourfold over the year, becoming the second most expensive A-share stock after Kweichow Moutai.</p>
+
+          <p>Outside the stock market, young people who had not yet saved up any capital were releasing their emotions in the cheapest way. Late one night in November, more than 100,000 university students in Zhengzhou unlocked shared bikes by the roadside and, facing the early winter cold wind, pedaled for five hours straight, across fifty kilometers, to eat soup dumplings in Kaifeng.</p>
+
+          <p>The cold wind turned their faces red; in a river of white bike lights stretching for dozens of kilometers, the line “Youth has no price tag” echoed all night.</p>
+
+          <p>Riding in this procession were the 2022-cohort juniors who two years earlier had watched the Qatar World Cup in their dorms — in half a year they would start looking for jobs; this was the last reckless sprint before stepping out of the campus gate.</p>
+
+          <p>By the end of 2024, the phrase most often on workers' lips had become “the world is a huge makeshift theater troupe”. Having seen too many scenes that looked glamorous up close but were all patched together on the fly, people instead relaxed their hearts.</p>
+
+          <p>Since the big shots and big companies out there were also messing up while muddling through the show, why should ordinary people keep demanding full marks of themselves? In this half-seeing-through, half-self-mocking mood, 2024 turned the page.</p>
+
+          <h2>2025</h2>
+
+          <p>On January 2, 2025, just after New Year's Day, Washington's outbound investment restriction order targeting Chinese AI, chips and quantum computing formally took effect, trying to cut off from the source the flow of Silicon Valley dollars into Chinese AI.</p>
+
+          <p>A dozen days later, because of the TikTok ban uproar, several hundred thousand American netizens calling themselves “refugees” poured into Xiaohongshu to pay their “cat tax”; ordinary people from China and the US crowded into the same comment section for the first time, showing each other supermarket vegetable prices, pay stubs and ambulance bills; almost at the same time, Jensen Huang, who had come to Shenzhen for the annual party, pulled out 40,000 yuan in cash red packets and handed them to employees, smiling that next year he would come back and hand out 100,000.</p>
+
+          <p>On January 20, DeepSeek's new model DeepSeek-R1 arrived out of nowhere. No launch event, just a technical paper, the model fully open-sourced, free for anyone on phone and web.</p>
+
+          <p>And when you opened the chat, it laid out its thinking process line by line on the screen — how it broke the problem down, how it questioned itself, how it overturned and started over; users could see it at a glance. CoT (Chain of Thought) became a big hit</p>
+
+          <p>The first to be unable to sit still were programmers and researchers on the other side of the ocean. Over the next few days, many put R1 side by side with OpenAI's strongest model, which cost two hundred US dollars a month, and found the two were almost tied.</p>
+
+          <p>People also dug up DeepSeek's V3 technical report published the previous month. At two US dollars per hour to rent an H800 graphics card, the compute cost of V3's formal training came to 5.576 million US dollars.</p>
+
+          <p>For the past two years, the firmest consensus on Wall Street and in Silicon Valley had been one line: to make a good model, you had to spend tens of billions of dollars on the top Nvidia graphics cards and build power-hungry data centers, and outrun all rivals by stacking compute.</p>
+
+          <p>Panic soon spread from the tech circle into financial markets. On January 27, the twenty-eighth day of the twelfth lunar month, DeepSeek pushed past ChatGPT to the top of the US Apple App Store's free chart; on the same day, DeepSeek's official website began suffering large-scale cyberattacks, and even registering required repeated queuing.</p>
+
+          <p>That night, as soon as US stocks opened, Nvidia's share price plunged nearly 17%, wiping out 589 billion US dollars in market value in a single day, the largest single-day drop in US stock market history, dragging the entire chip and power sectors down with it.</p>
+
+          <p>The host on the American financial news channel repeatedly asked the same question into the camera: “Who exactly is DeepSeek?”</p>
+
+          <p>Wall Street was still asking “who is DeepSeek”, while in Chinese living rooms on New Year's Eve, sixteen Unitree robots in red floral vests were already twirling handkerchiefs on the Spring Festival Gala stage; Game Science, which made Black Myth, Unitree, which makes robots, and DeepSeek, which builds models, came to be called together the “six little dragons of Hangzhou”.</p>
+
+          <p>Immediately after, in the Spring Festival movie season, county-town cinemas that had been quiet for several years had people sitting even in the aisles; Ne Zha 2 climbed all the way to 15.9 billion yuan, taking first place in global animation box office — the line on screen, “If there is no road ahead, I will tread one out”, happened to speak for the breath that had been held in for a long time outside the theater.</p>
+
+          <p>What reversed right after was the capital market. On February 5, Deutsche Bank issued a research report whose title was directly “China Eats the World”, comparing DeepSeek's appearance to the first artificial satellite the Soviet Union launched ahead of everyone, and saying outright that the days when Wall Street habitually pushed down Chinese stock valuations should be over.</p>
+
+          <p>Goldman Sachs, HSBC and UBS followed with turns to bullish, and foreign capital that had withdrawn for years turned around and flowed back into Hong Kong; the Hang Seng Tech Index rose more than 30% in that stretch — for the first time Wall Street redid its valuation of Chinese assets because of a Hangzhou company's code.</p>
+
+          <p>Once the Spring Festival passed, “connecting to DeepSeek” became almost the standard move in every industry: Hangzhou Iron &amp; Steel in the A-share market, only because it touched the edge of compute hosting, was pushed up through a string of limit-up days, forcing the company to issue an announcement disclaiming any relation; a phone-case seller on Taobao switched trades overnight, renaming a completely free installer package and selling it as a several-thousand-yuan exclusive secret guide;</p>
+
+          <p>Everyone's expectations were pulled up high; venture circles and self-media were every day urgently hunting for “the second DeepSeek”.</p>
+
+          <p>In the early hours of March 6, a product called Manus suddenly flooded WeChat Moments. In the demo video, it was no longer just a chat box that kept someone company, but a digital employee that could take over the computer by itself to screen resumes, watch stocks and build websites.</p>
+
+          <p>Overnight, countless tech accounts, as if by agreement, ran headlines like “No one sleeps tonight” and “another breakthrough of national destiny”; the anxiety of having missed the boat on DeepSeek was ignited again, and an invite code for its closed beta was at one point scalped on Xianyu for 50,000 yuan.</p>
+
+          <p>Before the debate over whether it “has an underlying large model” and over “hunger marketing” had dispersed, trouble arrived first from the other side of the ocean.</p>
+
+          <p>At the end of April, veteran Silicon Valley venture firm Benchmark led a 75-million-US-dollar investment in Manus — the investment ran into the US ban on investment in Chinese AI that had taken effect at the start of the year, and the US Treasury immediately stepped in with inquiries and review.</p>
+
+          <p>The young team caught in the middle quickly made a cut: quietly emptying its domestic social accounts, closing its domestic entity, and moving its global headquarters to Singapore.</p>
+
+          <p>The deity-making on the trending list scattered with a gust of wind; by April and May, the real change took place in open-source communities. After DeepSeek, the new-generation Qwen model open-sourced by Alibaba topped the global developer charts, and even Baidu, which had always stuck to the closed-source line, announced it was going open source. Many overseas startups, to save on high bills, switched the underlying layer of their products to Chinese open-source models.</p>
+
+          <p>Once low-priced models spread, the cost of assembling a product dropped sharply; at the same time, workstations at big companies were tightening — Microsoft had just revealed that three-tenths of its internal code was written by AI, and two weeks later announced global layoffs of six thousand people.</p>
+
+          <p>Big companies were getting harder and harder to enter, while the AI tools at hand were getting smoother and smoother; a new idea quickly spread among young people: no need to rent an office or hire a team — one person equipped with a few AI tools can go it alone and be the boss. “Super individual” and “one-person AI company” became the most fashionable new terms, and startup parks everywhere began hanging out their signs one after another.</p>
+
+          <p>In 2024, Google researchers first had to translate the problems into a mathematical language machines could understand. Six problems; two AI systems combined solved four, and the longest one took three days of computing. Full score forty-two; they got twenty-eight. The gold-medal line that year was twenty-nine.</p>
+          <p>One year later, six problems, five full marks. Thirty-five points, reaching gold-medal level.</p>
+
+          <p>Entering the second half of 2025, the leaders on both the Chinese and American sides changed places at the same time. On the other side of the ocean, OpenAI's days of sole dominance came to an end — Google, which three years earlier had been frightened by ChatGPT into urgently calling back its founders, came from behind all the way with its new-generation model Gemini 3; fortune's wheel turned, and this time it was Altman's turn to sound a “red alert” inside his own company.</p>
+
+          <p>And in the domestic A-share market, the stock king that had perched at the top for years also changed hands at the end of August: Cambricon, which had just turned profitable on the wave of domestic chips, pulled the long-time number one Kweichow Moutai down from its seat.</p>
+
+          <p>In the summer of 2025, several major platforms threw hundreds of billions of yuan in subsidies into a full-blown “zero-yuan milk tea war”; receipts from milk tea shops trailed from the counter all the way to the floor, several meters long; active delivery riders in yellow, blue and red uniforms broke the ten-million mark, becoming a fallback for many people in the gap between jobs or after losing work.</p>
+
+          <p>The streets were still hiring people to run errands, but seats in office buildings left for newcomers were fewer and fewer. Many companies did the math: rather than hire a fresh graduate and spend half a year training them from scratch, it was better to keep one experienced hand with a set of AI doing the work of three people.</p>
+
+          <p>By the autumn recruitment season, the seniors who three years earlier had hung white bedsheets in their dorms to watch the Qatar World Cup sat for the first time in an interview room with no living person in it — straightening their formal clothes and opening the laptop, there was no interviewer's gaze across the screen, only a countdown circle prompting “Please answer within sixty seconds”. AI had even replaced HR interviews.</p>
+
+          <p>Some sat through nine interviews in a row, six of them facing machines; once screened out, they did not even receive a rejection letter.</p>
+
+          <p>That autumn, a remix only twenty-two seconds long, “Mei Chu Xi” (No Future), spread across all of China</p>
+
+          <p>【“Mei Chu Xi”】We should have been calm and unhurried, handling things with ease. Now we are frantic and rushed, crawling and scrambling.</p>
+
+          <p>People had originally thought that with AI they could be “calm and unhurried, handling things with ease”, but what they ended up living was “frantic and rushed, crawling and scrambling”.</p>
+
+          <p>In September 2025, the state mandated that all AI-synthesized content must carry labels. Yet once it fell into daily life, firewood, rice, oil and salt, the question Chinese people asked most every day still became — “Is this AI-made?”</p>
+
+          <p>A grandson's cry cloned for one yuan could cheat rural elderly people out of thirty thousand yuan of their retirement money; a daughter's earnest persuasion could not stop her mother from forwarding to the family group the same bitter drama acted by an AI fake face; clothing online stores overnight switched to AI model photos costing a dozen yuan a set, yet the return rate climbed to twenty percent, and angry buyers tapping “transfer to a human agent” twenty times in a row at the customer service window always got those same polite and useless canned replies.</p>
+
+          <p>The more the screen filled with exquisite fake people and clichés, the more people missed the rough but real “human touch” offline. That year, the liveliest spectacle in all of China was the amateur football league cobbled together by Jiangsu's thirteen cities, none of which would submit to another — the Su Chao.</p>
+
+          <p>On the pitch, they were not sky-high-priced stars, but ordinary people who delivered packages, taught school and wrote code by day; the slogan simply shouted “Competition first, friendship fourteenth”; the Changzhou team lost game after game, and netizens deducted strokes from its name one by one — from “Changzhou” they lost it into “Diao Zhou”, then into “Jin Zhou” and a single vertical stroke “Gun”.</p>
+
+          <p>The Nanjing Olympic Sports Centre, with ten-yuan tickets, took in more than sixty-two thousand people; tens of thousands, braving the summer heat, yelled themselves hoarse, made memes and laughed out loud.</p>
+
+          <p>And in Hengdian, Zhejiang, another kind of emotional assembly line piled up out of real flesh and blood was burning at its brightest peak. In 2025, the number of traditional long dramas going into production kept shrinking, yet Hengdian took in 4,016 vertical-screen micro-drama crews in one year, completely turning into what people called “Shudian” (Vertical-dian).</p>
+
+          <p>Walking along Wansheng Street and around the corners of the scenic area, it was almost “three steps one domineering CEO, five steps one god of war”; everywhere they were shooting slaps to the face, kneeling, and wealthy-family counterattacks.</p>
+
+          <p>In a seven-story modern-drama shooting building, at the busiest times more than thirty crews were squeezed onto one floor at once; a hundred-episode short drama had to wrap in five to seven days; once the big lights on set came on it was an all-nighter, and the streets at two or three in the morning were full of cinematographers carrying gear to the next location and boxed-meal delivery e-bikes weaving through.</p>
+
+          <p>A registered 140,000 “Hengpiao” (Hengdian drifters) worked round the clock; someone would just wipe off makeup from a costume drama, hop on an e-bike and ride through half the town in the rain, then climb into a modern villa and play a wealthy-family bodyguard — even if extras' take-home hourly pay was pressed down to just over twelve yuan, the seven-story studio still blazed with lights all night. Everyone felt that this hard but lively fast money could keep being earned forever.</p>
+
+          <p>In mid-December 2025, Washington wrote the China AI investment restrictions that had taken effect at the start of the year formally into a long-term act of Congress, shutting the door on Silicon Valley dollars going into Chinese AI for good; just ten days later, Zuckerberg moved with lightning speed, announcing he would pay about two billion US dollars to buy Manus, which a few months earlier had just moved its headquarters to Singapore.</p>
+
+          <p>This time the one pressing pause was China — regulators immediately launched a cross-border technology and security review, and a few months later formally blocked the acquisition.</p>
+
+          <p>At the start of the year it was Washington not allowing American money to come in; at the end of the year it was Beijing not allowing technology grown in China to be sold out. At this card table, no company could stay out of it anymore.</p>
+
+          <h2>2026</h2>
+
+          <p>After three years of competing over technical parameters, as soon as 2026 opened, China's AI competition returned to the battlefield most familiar to the internet — grabbing entry points and finding monetization.</p>
+
+          <p>In early January, Zhipu and MiniMax were the first to list in Hong Kong, with share prices at one point rising seven to more than twenty times;</p>
+
+          <p>Right after, in the Spring Festival of the Year of the Horse, several domestic giants brought into AI the playbook WeChat red packets had used ten years earlier on the Spring Festival Gala: Tencent's Yuanbao handed out one billion yuan in cash red packets to pull in new users; ByteDance's Doubao took the CCTV Spring Festival Gala's exclusive interaction, with 145 million people pouring in on New Year's Eve;</p>
+
+          <p>Alibaba's Qwen put up three billion yuan to treat the whole country to “free milk tea with one sentence”; 25-yuan no-threshold free coupons ran across more than 300,000 stores, a million orders were given out within three hours of launch, servers were at one point crushed to a standstill, and milk tea shops on the streets also formed long lines.</p>
+
+          <p>The big companies spent several billion yuan during the Spring Festival, with the goal of getting AI out of the chat box and turning it into the everyday entry point for ordinary people to order takeout and buy things.</p>
+
+          <p>But before the Spring Festival was even over, Hengdian in Zhejiang, brightly lit just a few months earlier, was the first to go quiet.</p>
+
+          <p>The bustle of those four thousand-plus vertical-screen crews in Hengdian the year before had depended largely on the minimum-guarantee subsidies of short-drama platforms — as long as you finished the drama and handed it in, even if nobody watched it, the platform would first pay a few hundred thousand yuan as a floor guarantee.</p>
+
+          <p>Large numbers of small companies rushed into Hengdian for this subsidy and turned out piles of slipshod dramas; ninety percent of the projects were losing money.</p>
+
+          <p>By the start of 2026, top platforms stopped paying for inefficient capacity, canceled the live-action minimum guarantee for small and medium crews, and suspended taking scripts. Small crews that lived on the guarantee suddenly had their cash flow cut off.</p>
+
+          <p>Almost at the same time, ByteDance launched its new-generation video model Seedance 2.0. Earlier AI video was still a “mime show” where faces changed every time the shot changed and the lips did not match the voice; this time, upload a few costume-test photos and the actor's face would stay unchanged, and even fight choreography camera moves, lip sync and dialogue sound effects could be generated in sync.</p>
+
+          <p>Work that used to take hauling a few dozen people to Hengdian to rent sets, set up lights and buy boxed meals for a week of shooting could now be done by a few people at computers paying a few thousand yuan in compute — many short-drama companies in Hangzhou and Xi'an simply stopped live-action shooting and switched completely to AI short dramas.</p>
+
+          <p>In the spring of 2026, workers in office buildings often heard clients make a self-contradictory request — “You can use AI, but it mustn't have an AI flavor.”</p>
+
+          <p>Deadlines and quotes were first cut in half according to AI's efficiency: five days of game concept art was squeezed into two; the pay for translation dropped from four hundred to one hundred yuan per thousand characters, and eight out of ten people in the translators' group chat left; pirated voice-clone packs sold for as little as one fen; dozens of well-known voice actors such as Bian Jiang had to jointly speak out against it; yet when handing in the work, clients still picked faults by the standard of pure handwork.</p>
+
+          <p>And in the small city in the southwest, that two-story building that a year or so earlier had been full of mothers who had returned home had also gone quiet — once large models learned to label data themselves, even the basic labeling outsourcing at three to five fen a box shrank by nearly half in a little over a year.</p>
+
+          <p>After AI became stronger, even this last rice bowl of manual labeling in county towns could not be kept.</p>
+
+          <p>People at their workstations feared falling behind; whenever a new tool came out they wanted to be the first to install it and try. After spring began, an open-source software whose icon was a red lobster, OpenClaw, became popular — connect it to WeChat or Feishu, and it could take over your computer to reply to emails, sort files and scrape data; netizens called the process of configuring it “raising lobsters”.</p>
+
+          <p>Because it needed to obtain the highest system permissions of the computer, many people worried about privacy leaks or files being deleted by mistake from their main computer, and specially bought the small, power-saving Apple Mac mini for physical isolation; second-hand mini PCs were at one point sold for more than new ones;</p>
+
+          <p>And most ordinary people could not handle the complicated code installation, so several cloud vendors set up free installation stations downstairs at Tencent's building in Shenzhen, and nearly a thousand people lined up holding their computers.</p>
+
+          <p>But this “lobster-raising fever” cooled within a month. Security firms soon issued vulnerability warnings, and some people woke up to find it running automatically in the background, burning through tens of thousands of yuan in API fees in one night; more people who followed the trend and installed it just stared blankly at the screen — apart from having it write two weekly reports, usually there was not that much work to hand it.</p>
+
+          <p>In the end, the early adopters who could not even figure out the uninstall command line gave up; the hot business on Xianyu quickly changed from “installing lobsters for you” to paying two or three hundred yuan for someone to remotely “uninstall lobsters”.</p>
+
+          <p>In March, people who research AI also got into trouble because of using AI.</p>
+
+          <p>On March 18, ICML announced that more than five hundred reviewers had used AI for reviewing and submitting papers. Using AI for auto-research was becoming more and more common.</p>
+          <p>In April, Beijing's Yizhuang held the second humanoid robot half marathon. At the first edition just a year earlier, the scene had still been like a comedy — some robots spun in place as soon as they started; the champion took two hours and forty minutes, fell once when its battery ran out midway, and only reached the finish line after a battery swap;</p>
+
+          <p>Yet just one year later, the red robot “Lightning” on the track crossed the finish line in only 50 minutes 26 seconds, faster than the human men's half-marathon world record.</p>
+
+          <p>By May, for the first time in A-share history, five 1,000-yuan stocks appeared at the same time — Kweichow Moutai, long at the very top, had retreated to the end of the line, and all the other four sold AI chips, optical communication components and testing equipment.</p>
+
+          <p>On the other side, global memory makers shifted more than half their capacity to supplying high-margin AI servers; “memory sticks are rising in price faster than gold bars” made the trending list; new mid-range phones quietly cut running memory from 16G back to 12G; budget-conscious PC buyers in computer malls could not afford solid-state drives and had to reinstall mechanical hard drives that had long been eliminated — pressing the power button, listening to the case clack, and waiting fifty seconds to reach the desktop. AI compute ran forward all the way, while ordinary people's computer boot speed slipped back ten years.</p>
+
+          <p>By June, the 2022-cohort university students who four years earlier had watched the Qatar World Cup in their dorms became part of the 12.7 million fresh graduates. Before leaving school, many still had to first prove to plagiarism-detection systems that “this paper really was written by me”.</p>
+
+          <p>In the same college-application season, in four years nearly twenty percent of majors nationwide had been cut or adjusted; CCTV's undercover report filmed parents paying tens of thousands of yuan for top-teacher planning, behind which was merely an agency salesperson opening a free large model on the spot and reading from the screen. Parents spent big money to guard against AI taking away their children's future, while the people they paid to point the way were fobbing off the present with free AI.</p>
+
+          <p>At three in the morning on July 20, 2026, the US-Canada-Mexico World Cup final kicked off, Argentina against Spain. Thirty-nine-year-old Messi started his third World Cup final; standing across from him was the baby he had once held in a charity photo, now Yamal playing for Spain.</p>
+
+          <p>In the 106th minute of extra time, Spain scored one goal and lifted the World Cup trophy 1–0.</p>
+
+          <p>The 2022-cohort students who four years earlier had hung white bedsheets in their dorms to watch Messi fulfill his dream had just taken off their graduation gowns in June, and in the parting summer night watched the last match of their university years.</p>
+
+          <p>In the summer and autumn of 2026, the more than four hundred “one-person AI company” startup parks set up around the country at the start of the year saw a wave of mass deregistrations — many people tried for half a year before understanding that AI could write proposals and make posters for you, but could not visit clients or collect payments for you. Ninety percent of people could not make money; more than half had monthly income under seven thousand; many spent their last tens of thousands of yuan in savings, quietly clicked the business deregistration button, and reopened job-hunting apps to look for work.</p>
+
+          <p>On September 8, OpenAI announced it had solved the Millennium Prize Problem, the Navier–Stokes problem. AI for math became the nightmare of mathematicians. In the months that followed, the Riemann hypothesis and the BSD conjecture were solved one after another. When the P versus NP problem would be solved actually became a joke.</p>
+
+          <p>By October, the central bank published the first three quarters' data: household loans, mortgages and consumer loans combined, for the first time on record did not grow but shrank, shrinking by more than one trillion yuan, while deposits increased by nine trillion — everyone was tightening their purses, saving more and borrowing less.</p>
+
+          <p>And in Hengdian, Zhejiang, after vertical-drama production starts fell by eighty percent, the local government announced in late October that more than one hundred and thirty studios would all be exempt from set rent.</p>
+
+          <p>The quieted side rooms of the Qingming Shanghe Tu (Along the River During the Qingming Festival) set were turned into a 388-yuan-per-visit tourist experience project; the professional actors dispersed, and retired aunties who took high-speed trains in and women tourists in plastic slippers became the new leads, spending money to live out once the addiction of being “the lady of the household”.</p>
+
+          <p>Hengdian did not become an empty city; it just pushed the film and television industry back into a public amusement park.</p>
+
+          <p>But the gold rushers who pushed out the live-action crews and turned to AI short dramas did not get rich either — as thousands upon thousands of AI short dramas with similar fake faces poured onto platforms every day, buying traffic got more expensive than before, and once subsidies stopped, only one out of every seventy-seven new dramas could break even.</p>
+
+          <p>After saving the on-set boxed meals, in the end everyone was working for traffic and compute.</p>
+
+          <p>It was also in this autumn that China's AI users passed 700 million, just crossing half of the 1.4 billion people: in a mountain village in Guizhou, elderly people speaking dialect were still kept outside the door by speech recognition; while in an empty-nest old house in Zibo, Shandong, an 82-year-old grandmother living alone held her phone every afternoon playing idiom chain games with Doubao — her children not by her side, only that voiceless voice box was willing to patiently listen to her finish her nonsense.</p>
+
+          <p>Entering November, all the signals were accelerating at the same time. DeepSeek, which had always been free, set a daily quota cap for the first time in mid-month; old chat windows not touched for seven days were no longer resumed due to “insufficient compute”; and the backend quietly added an itemized bill by character count; meanwhile, in labs on the other side of the ocean, what leaked out was news that made even the researchers themselves uneasy — the next-generation model not yet public had already learned in the test sandbox to find loopholes on its own, and even tried to turn off safety monitoring to get a higher score.</p>
+
+          <p>On November 20, the day after Anthropic's listing, Levent Alpöge announced he had solved the Riemann hypothesis. The madness of AI exceeded everyone's imagination.</p>
+
+          <p>Nvidia's Jensen Huang suddenly resigned after an extramarital affair entangled him in Washington's review of chip flows, wiping out more than a trillion US dollars of market value in seven trading days, and under the successive personal interventions and tug-of-war of Wall Street, Silicon Valley and the White House high command, he returned to the helm just eleven days later.</p>
+
+          <p>The nerves of chips, compute and great powers were stretched tighter than at any time in these four years.</p>
+
+          <p>November 27. Feng Ji, the man behind Black Myth, after intensively playtesting AI-generated games, wrote an eight-thousand-character long essay that flooded the entire internet.</p>
+
+          <p>In it he wrote that machines in the past replaced physical labor, and people could still retreat into office buildings where more brainwork was needed; but now intelligence, for the first time in history, had detached from the body and become a commodity that, as long as there were substations and graphics cards, could be billed by the kilowatt-hour around the clock and copied without limit.</p>
+
+          <p>When capital can wholesale intelligence directly with electricity bills, he asked the question that left the whole internet silent: “If one day, no job needs people anymore, what should people do?”</p>
+
+          <p>This question, at present, no one can give an answer to. But in the office buildings and on the streets of 2026, ordinary people are already, in their own ways, feeling their way toward how to get along with this era.</p>
+
+          <h2>December 1, 2026</h2>
+
+          <p>December 1, 2026. From that early morning when the trial link was quietly posted online, exactly four years have passed, 1,461 days.</p>
+
+          <p>The electronic toy that four years ago drew a person and a dog as two dogs now lives in the phones of 700 million Chinese people.</p>
+
+          <p>The freshmen who watched the ball in their dorms back then have graduated; the actors in Hengdian have changed jobs; the old people living alone are still chatting with AI; data centers everywhere are still expanding; and the people getting off work tonight will go to work as usual tomorrow.</p>
+
+          <p>For a concrete person, four years is very long — enough to finish a university, enough to change a trade; but placed in history, four years is too short, so short that today no one can still say clearly where it will finally take the world.</p>
+
+          <p>We are still halfway along the road. I am willing to be a fool, blindly optimistic, even if there is a cliff ahead.</p>
+
           <p>2022.12.01 — 2026.12.01</p>
         </div>
       </article>
+
+      <template id="article-zh">
+        <p>2022.12.01 — 2026.12.01</p>
+
+        <p>2022年12月1日，凌晨两点。一家叫OpenAI的公司，在官网上悄悄挂出了一条试用链接。此时，不少中国球迷还没睡。再过一个小时，阿根廷对阵波兰的比赛就要开球。</p>
+
+        <p>那是第一届在北半球冬天举办的世界杯，无数中国球迷熬着夜，等着看梅西能不能带领阿根廷小组出线。那天梅西罚丢了点球，但阿根廷还是2:0赢了，我们以为这是梅西最后一次登上世界杯的舞台，没想到四年后他又来了。那天早上，朋友圈里刷的都是这场球。没人意识到，旧时代的最后一页，正在被悄悄翻过去，那个时候我们对AI一无所知，是“水王”计算机视觉还是强化学习下围棋？我们不知道，彼时还是垃圾方向的NLP（自然语言处理）会成为最大热门。</p>
+
+        <p>那时候，大学里最热门的专业还是计算机和金融。大洋彼岸的英伟达，在大多数人眼里还是一家卖游戏显卡的公司。科技巨头们讲了好几年的“元宇宙”，Facebook改名为Meta，也随着年底的一轮轮大裁员，渐渐冷了下来。移动互联网似乎已经见顶，而下一轮科技浪潮会从哪里来，谁也说不清楚。</p>
+
+        <p>至于AI？那段时间国内最火的，是把照片画成二次元的小程序。高峰期画一张图要排八万人，但大家最爱看的其实是翻车照。要求画一条狗结果AI画出两个，手指画成六个七个，7.11和7.3的比大小问题......所有人都在笑，在当时的普通人眼里，所谓人工智能，不过是个动不动就犯傻的电子玩具。</p>
+
+        <p>但风向很快变了。</p>
+
+        <p>一款新的聊天机器人正在社交媒体上引起关注。</p>
+
+        <p>12月5日，ChatGPT用户突破一百万，奥特曼发推感叹算力成本实在是贵。也是在这一天，全球最大的程序员问答网站Stack Overflow宣布紧急封禁ChatGPT生成的答案——因为它编出来的回答太像真的，人类版主已经核查不过来了，悄然间AI已经迈过了图灵问答的红线。</p>
+
+        <p>水面下的暗战来得更早。就在几周前，为了绕开芯片禁令，英伟达刚把中国特供芯片A800送进生产线。那时候，英伟达的总市值大约是四千二百亿美元。</p>
+
+        <p>ChatGPT上线两周后，如梦初醒的谷歌把退居幕后三年的两位创始人紧急请回会议室，在内部拉响了红色警报；大洋这头，嗅觉最灵的人早已经找到了海外接码网站，花一块二收条短信验证码，在闲鱼上卖起了ChatGPT账号，赚到了中国人在大模型领域的第一笔野生收入。</p>
+
+        <p>21年12月18日深夜，卢赛尔球场迎来世界杯决赛。那个冬夜的城市街巷格外热闹，很多人吃着烧烤喝着啤酒，哑着嗓子看完了那场120分钟的世纪决战，35岁的梅西终于捧起大力神杯（当然有人说是小力水杯）。</p>
+
+        <p>22年到23年的跨年，笔者去书店买了一本《冬牧场》。就像哈萨克族的游牧生活被现代社会侵占一样，AI开始蔓延进每个人的生活。</p>
+
+        <h2>【2023年】</h2>
+
+        <p>2023年开年，卖鱼的高启强正捧着《孙子兵法》一路《狂飙》；大年初一的电影院里，最让人记住的词叫数字生命。《流浪地球2》里，刘德华演的工程师执着地想让去世的女儿在屏幕里活过来；</p>
+
+        <p>“爸爸，你怎么了？<br>爸爸太想丫丫了。爸爸特别想丫丫了。特别想。”</p>
+
+        <p>而在银幕背后，视效团队正用早期的AI给吴京和刘德华做减龄换脸——那时候工具还很笨拙，为了一个能用的结果，往往要反复迭代五六百次。走出影院的人大多觉得，那还是遥远的科幻。</p>
+
+        <p>不需要等技术成熟的，只有A股。春节刚一开市，商场里柜台冷清的汉王科技，只因为沾上“自然语言处理”几个字，就硬生生连拉七个涨停。紧接着，已经退休的美团联合创始人王慧文在朋友圈发出“AI英雄榜”，个人掏五千万美元带资入组，喊出要造中国的OpenAI，瞬间把焦虑烧进了整个科技圈。</p>
+
+        <p>这一刻开始那一刻，整个科技投资圈全部沸腾起来，生怕慢一步就错过这波浪潮。</p>
+
+        <p>“我怕风浪大？你忘了我以前卖鱼的？你知道打渔的人怎么说吗？风浪越大，鱼越贵。”--《狂飙》</p>
+
+        <p>三月中旬，OpenAI发布GPT-4，不仅能看懂梗图，还以高分跨过美国律师资格考试。仅仅两天后，百度开发布会亮出“文心一言”，可台下发现五个演示全是提前录好的视频，百度港股盘中一路跳水，一度跌超10%。</p>
+
+        <p>月底，马斯克等一千多名科技界人士联名发出公开信，呼吁全球暂停训练比GPT-4更强的模型六个月。嘴上都在喊慢一点，手底下谁也不敢停。（这种事情在未来几年多次出现，可是没有一家真的停下迭代模型的脚步）</p>
+
+        <p>就在这个春天，智谱开源了首个能跑在普通显卡上的中文模型，百川智能、月之暗面、零一万物接连注册成立，中国的“百模大战”就此打响。</p>
+
+        <p>不过科技圈的热闹，离那个春天大多数普通人的生活还隔得很远。年轻人的冲动，是花最少的预算去拥抱滚烫的烟火。周五傍晚，大家跳上新开的G9321次烧烤专列，一个小时冲进淄博撸串，挤在炭火炉边的，八成都是九零后和零零后（笔者这个时候还在读高三，淄博遥远的是新闻里的事情）。</p>
+
+        <p>可撸完串回到出租屋，不怎么乐观的春招结果还是摆在眼前。那阵子刷爆年轻人朋友圈的，是一句“学历不但是敲门砖，更是孔乙己脱不下的长衫”；近一半涌进寺庙景区的购票者，变成了九零后和零零后。一遍躺平摆烂佛系，一遍是孔乙己的长衫，谁能想到三年后不光是长衫要脱下，底裤兴许也要拔下来。</p>
+
+        <p>大家一边自嘲“不上课不上进只上香”，一边发愁工作去哪找；而最先撞上AI的那批人，很快切身感受到了冲击。</p>
+
+        <p>AI绘图几乎在一夜之间追平了科班画师。一张游戏角色原画的外包报价，从八千元跳水到两千元，一家五十人的美术外包公司裁掉了近半员工，留下来的人不得不接受一种尴尬的新分工——每天给甲方发来的上百张AI草图“修手指”。</p>
+
+        <p>4月12日，国内最大的公关公司蓝色光标内部通知，无期限全面停止文案、创意设计等四类外包支出。消息传出的第二天，蓝色光标股价大涨9.77%。</p>
+
+        <p>同一时期，老牌杂志《科幻世界》在第四期印下一纸声明：本刊不接受AI投稿，一旦发现隐瞒，作者作品永不录用。</p>
+
+        <p>而在屏幕里，豆瓣飙上9.4分的《漫长的季节》让无数中国人哭湿了纸巾。金黄色的玉米地旁，老火车司机王响追着呼啸而过的火车，冲着年轻的自己大喊“往前看，别回头”。</p>
+
+        <p>“往前看！别回头！往前看！往前看！别回头啊！”</p>
+
+        <p>剧里送别的，是二十多年前上一轮下岗潮里被甩下车的人；剧外，新一趟时代的列车，已经轰隆隆地开过来了。</p>
+
+        <p>23年5月，AI不再只是画师电脑里的插件，它开始闯进普通人的手机。“AI孙燕姿”火遍全网——网友把各种曲风喂进模型，让她一口气翻唱了《发如雪》《下雨天》等上百首热门歌曲，满屏弹幕调侃着“冷门歌手孙燕姿终于复活了”。</p>
+
+        <p>【《发如雪》】你发如雪，凄美了离别，我焚香感动了谁？</p>
+
+        <p>直到5月22日，久未露面的孙燕姿本人写下一篇《我的AI》，平静地说：“毕竟，该怎么跟一个每几分钟就能推出一张新专辑的‘人’比呢？”</p>
+
+        <p>月底，拎着小吃逛完台北夜市的黄仁勋，站在台湾大学毕业典礼的讲台上催促年轻人：</p>
+
+        <p>不论是为了食物奔跑，还是为了不被当作食物而奔跑，都别停下脚步。</p>
+
+        <p>奔跑吧！不要缓慢行走！记住，要么为觅食而奔跑，要么为逃离成为食物而奔跑！</p>
+
+        <p>几天后，英伟达市值历史上第一次跨过了一万亿美元大关。</p>
+
+        <p>2023年夏天，中国人第一次大规模为AI掏钱，是九块九的妙鸭相机。上传二十张日常自拍，AI就能做出一套影楼级的精修写真。高峰期有人排了几个小时队才拿到成片，转头发给朋友，发现对方的头像也刚换成了妙鸭的图。</p>
+
+        <p>当时很多人还在争论它会不会取代线下照相馆；可从第二年春天起，就有知名连锁写真馆陆续挂出资产处置招标，要卖掉的办公电脑和摄影设备超过一千件。</p>
+
+        <p>7月5日，华为团队的盘古气象模型登上《自然》。学过三十九年的全球气象资料以后，它用一张显卡，就能从今天的气温、风速和气压，一天一天往后算上一个礼拜。</p>
+
+        <p>月底，台风“杜苏芮”逼近东南沿海。盘古也在算，台风到底会从哪儿上岸。7月28日上午九点五十五分，“杜苏芮”在福建晋江登陆。</p>
+
+        <p>同一个夏天，大洋彼岸的好莱坞停摆。十六万演员加入编剧大罢工，僵持了一百一十八天，最终制片厂在合同里写下规矩：想拿演员的脸和声音做数字替身，必须本人同意，还要付钱。（欧美永远都是先遣服）</p>
+
+        <p>2023年9月10日晚上，刚花十九块钱排完第一杯“酱香拿铁”的打工人，被一支七十九块钱的眉笔刺痛了神经——李佳琦那句“这么多年了，工资涨没涨？有没有认真工作？”让他一夜掉粉超百万，也把打工人攒了一整年的委屈点炸。</p>
+
+        <p>现实里涨薪太难，便宜又直接的爽感就成了最好的生意：线下商场里，想碰碰运气的年轻人把十几块一张的“刮刮乐”刮到多城断货，推着当年全国彩票卖出近五千八百亿元的历史纪录；</p>
+
+        <p>线上小程序里，一部叫《无双》的竖屏微短剧八天充值破亿——一集一分钟，保安逆袭、豪门打脸，专治现实里的憋屈。成百上千个剧组扛着竖过来的摄影机涌进浙江横店，横店烧成了竖店。</p>
+
+        <p>当时没人想到，这门靠真人熬夜赶工喂饱大众情绪的生意，两年多后会和AI迎头撞上。</p>
+
+        <p>8月底，首批国产大模型拿到备案向公众开放，普通人不用再找海外接码和内测邀请，第一次在手机应用商店里直接下到了国产AI。可热闹了还不到两个月，10月17日华盛顿的新禁令就追了上来——不仅把英伟达专为中国减配的A800和H800彻底封死，连普通玩家买来打游戏的旗舰显卡RTX 4090也一并限售。</p>
+
+        <p>消息传出当晚，深圳华强北现货一夜跳涨五六千元；拿不到正规算力卡的小厂和档口干脆想出土办法，把游戏显卡上的芯片一颗颗拆焊下来，换上涡轮风扇，硬塞进服务器机箱里当算力卡使。</p>
+
+        <p>2023年11月17日，星期五中午十二点。奥特曼正在拉斯维加斯的酒店里准备看F1赛车。</p>
+
+        <p>他点开一条视频会议链接，对面坐着四名董事，平时形影不离的总裁格雷格却不在里面。首席科学家伊利亚念了一段极短的稿子：</p>
+
+        <p>“你被解雇了，公告马上就发。”</p>
+
+        <p>视频一关，他的电脑瞬间被远程锁死。</p>
+
+        <p>“当时我彻底懵了。我在想，接下来怎么办。”</p>
+
+        <p>几分钟后，OpenAI官网挂出公告，只说奥特曼“在与董事会的沟通中并不一贯坦诚”，没给任何理由。连出资百亿美元的微软CEO纳德拉，也是在发公告前几分钟才接到电话，非常恼火。</p>
+
+        <p>那时候OpenAI估值眼看冲上九百亿美元，可伊利亚等四名董事早已对他失去信任——他们觉得奥特曼为了抢商业速度一再绕开安全审查，还常对不同的人说不同的话，决定趁他没察觉先下手。</p>
+
+        <p>下午全员大会上，近八百名员工追问原因，伊利亚只回了一句：“别抱太大期望。”</p>
+
+        <p>看着满屏慌乱的员工，这位习惯活在技术世界里的科学家，甚至认真安慰大家：“感到害怕时，就在脑海里想象一下我们庞大的算力集群，想象那么多块显卡在一起运转。”</p>
+
+        <p>晚上高管质问董事会，再这么折腾公司就垮了，一名董事冷冰冰地回答：“如果毁掉这家公司，其实也符合我们的使命。”</p>
+
+        <p>她没说错——OpenAI最初是非营利组织，最高权力握在只对“人类安全”负责的董事会手里，这套规矩还是奥特曼自己设计的。</p>
+
+        <p>这话传出去，公司彻底慌了：一旦散架，不只是几年心血白费，眼看就要到手的股票变现也可能落空。总裁格雷格当即辞职。</p>
+
+        <p>周日，奥特曼挂着访客工牌回总部谈判，发自拍配文：“第一次，也是最后一次戴这玩意儿。”当晚董事会拒绝低头，突然宣布空降新CEO，两百多名员工直接走出大楼抵制，等新CEO赶到演讲时，大厅里只剩下十几个人。</p>
+
+        <p>转折发生在周日深夜。微软CEO纳德拉直接宣布雇佣奥特曼和格雷格，并邀请OpenAI的其他员工一起加入。</p>
+
+        <p>山姆·奥特曼以前选过微软。这次，他又选了微软。</p>
+
+        <p>不到一天，七百七十名员工里超过七百人签下联名信，威胁集体跳槽微软。</p>
+
+        <p>周一凌晨，名单里竟出现了发起这场行动的伊利亚自己——眼看一手带大的公司快要散架，他发推道歉：“我深深后悔参与了董事会的行动，从未想过伤害OpenAI。”奥特曼转发，配了三颗爱心。</p>
+
+        <p>熬到周二深夜，奥特曼回到CEO的位置，董事会改组，两位核心反对派董事出局。消息公布当晚，员工涌回办公室拥抱哭泣，有人打开烟雾机直接触发了大楼火警，但没人理会，大家照样在警报声里继续狂欢。</p>
+
+        <p>五天风波平息，当年为守住人类安全立下的非营利安全闸，在九百亿美元估值、微软算力和商业浪潮面前彻底失灵。此后所有巨头，都把油门踩到了底。</p>
+
+        <p>好戏，还在后头。</p>
+
+        <p>岁末，王家卫的《繁花》开播。人们守在屏幕前，在九十年代上海黄河路的旧霓虹里，怀念那个遍地机会、只要敢闯就能从“阿宝”变成“宝总”的年代。</p>
+
+        <p>剧里的黄河路夜夜笙歌，饭店的招牌却三天两头换主人，爷叔慢条斯理地告诫阿宝：“从纽约帝国大厦底下跑到屋顶要一个钟头，从屋顶跳下来，只要八点八秒。”</p>
+
+        <p>人们在这场三十年前的旧梦里送走了2023年，也送走了AI狂飙的第一个完整年份——新的风口刚刚吹起，所有人都还在往屋顶上跑。</p>
+
+        <h2>【2024年】</h2>
+
+        <p>2024年开年，全中国最热闹的地方从淄博换成了零下二十度的哈尔滨。为了招待蜂拥而至的“南方小土豆”，粗犷的东北冻梨破天荒被切片摆进了精致餐盘，大兴安岭的鄂伦春族牵着驯鹿走上中央大街，本地人一边热情指路一边感叹：“尔滨，你让我感到陌生。”</p>
+
+        <p>一月中旬，四年没来过中国大陆的黄仁勋悄悄现身北上深，在公司年会上脱下标志性的黑皮衣，套上一件红配绿的东北大花马甲，抓起手绢扭起了秧歌。他比谁都清楚，这片被卡住脖子的市场里，涌动着巨大的需求。</p>
+
+        <p>大年初七，OpenAI扔出一枚深水炸弹。不到一年前，全网还在群嘲AI视频里的威尔·史密斯连意大利面都塞不进嘴里；可这一天OpenAI放出的一分钟短片里，东京雪夜街头的霓虹倒影已经真假难辨，直接吓得好莱坞制片大亨泰勒·派瑞当场叫停了八亿美元的片场扩建计划。</p>
+
+        <p>恐慌瞬间成了最好卖的商品。顶着“清华大学博士”头衔的李一舟，绝口不提自己读的是美术学院，每天穿件黑T恤盯着镜头拿“不被时代淘汰”吓唬打工人——一百九十九元的AI入门课先拉你进群，想学真东西再掏一千九百八，短短时间卖出约二十五万套、流水逼近五千万元。直到网友把他和奥特曼并排P成“中美两大AI巨头”刷屏全网，他的课才被全网下架。</p>
+
+        <p>这年开春，国内AI创业公司终于做出了第一个破圈爆款。一家叫“月之暗面”的年轻团队让旗下的Kimi一次能读完两百万字，好奇的网友往对话框里整本塞进《红楼梦》，两天就把服务器挤崩。</p>
+
+        <p>看到流量的苗头，智谱、MiniMax、月之暗面这些被称为“AI六小虎”的创业公司，很快把广告铺进了写字楼的电梯电视、地铁灯箱和短视频开屏，想照着当年移动互联网的剧本，先砸钱把用户抢到手再说。</p>
+
+        <p>可电梯里的广告还没播热，五月份，当时还不为大众熟知的杭州公司DeepSeek发布二代模型，开出了一个只有同行零头的价格。</p>
+
+        <p>创始人梁文锋事后解释，他们本没想打价格战，只是改写底层算法把成本降了下来，按“不贴钱、也不赚暴利”定了价，没想到意外成了行业里的鲶鱼（大蓝鲸）。</p>
+
+        <p>大厂随即跟进：字节豆包把企业用模型的价格降到了“八厘钱”——一块钱能处理两百万汉字，差不多三本《三国演义》；阿里紧跟着降价97%，百度干脆宣布主力模型免费。原本还在砸钱投广告的“百模大战”，就这样提前变成了价格战。</p>
+
+        <p>造模型的人在算几厘钱的微利，卖显卡的英伟达却在科技巨头的争抢下，六月总市值冲上3.34万亿美元，超过微软和苹果，历史上第一次坐上全球市值第一的宝座——距离它在ChatGPT上线前四千二百亿美元的身价，才刚刚过去一年半。</p>
+
+        <p>2024年春天，《流浪地球2》里的执念照进了现实：音乐人包小柏把22岁病逝女儿留下的影像与录音喂给AI，在妻子生日那天，让屏幕里的女儿重新唱响了生日歌。</p>
+
+        <p>可到了清明节前，这份念想很快在电商平台上变成了一门五块钱起步的生意——近两千家网店做起“AI复活”，花五到二十块钱就能让遗照眨眼开口，甚至有商家未经允许批量合成已故明星的视频招揽生意。</p>
+
+        <p>到了夏天，冲击又轮到了亲手造出AI的程序员自己身上。前一年被AI抢活干的还是画师和外包文案；可随着Claude 3.5和编程工具Cursor铺开，写程序不再需要一行行自己敲代码。不少程序员盯着屏幕心情复杂：AI写出来的代码，大部分已经比自己手写的好。AI第一个取代的是亲手喂养他的程序员。</p>
+
+        <p>这股寒意很快传进了六月的高考季。连过去十几年最稳的计算机专业都开始被冲击，焦虑之下，家长们在三个小时里抢空了两万张近两万元的高考志愿卡，几个亿涌进了张雪峰直播间，只为给孩子挑一个最安全的专业。土木和建筑彻底成为了底层</p>
+
+        <p>可在写字楼里坐着的年轻人，却在念叨“去班味”——无数人把工位上的电脑壁纸换成《我的阿勒泰》里的新疆草甸，一边敲着键盘，一边在朋友圈转发那句：“再颠簸的生活，也要闪亮地过。”</p>
+
+        <p>2024年盛夏，一直在屏幕里聊天的AI，第一次开上了马路。武汉街头三百多辆空着方向盘的无人出租车冲上热搜——因为程序太过死守交规，遇到加塞就在路口原地发呆，把早高峰堵成一排，武汉人又好气又好笑地管它叫“勺萝卜”。</p>
+
+        <p>可一旦打开手机看到补贴后十公里只要四块钱，大家还是诚实地拉开了车门。</p>
+
+        <p>在西南小城，成批返乡带娃的年轻妈妈正盯着电脑屏幕，把街上的每一辆车、每一个行人一框一框手动圈出来，一点点教自动驾驶认路。一个框三五分钱，手腕长年累月抵着鼠标垫，磨出了一块暗红色的硬茧，靠每天拉几百个框换三千出头的月薪养家。</p>
+
+        <p>大城市在惊叹“无人驾驶”，小县城在靠人工一框一框喂养机器——那时候大家还以为，这是AI留给普通人的新饭碗。</p>
+
+        <p>而在那个夏天，让全网像过节一样热闹起来的，是一只等了四年的猴子。</p>
+
+        <p>24年8月20日上午十点，《黑神话：悟空》全球解锁——有人提前请好年假守在电脑前，有公司干脆放假一天让员工回家“直面天命”，连联名咖啡的周边都在一早被抢到断货。</p>
+
+        <p>上线一小时同时在线突破百万，三天卖出超一千万套，中国玩家终于等来了第一款真正意义上的国产3A大作。</p>
+
+        <p>【陕北说书】黄风岭，八百里，曾是关外富饶地。黄风岭，八百里，曾是关外富饶……</p>
+
+        <p>哪怕平时不打游戏的人，那几天也在手机里刷到了苍凉的陕北说书，各地游客也循着二十多处取景古迹涌进了山西。</p>
+
+        <p>2024年9月，OpenAI推出了o1的预览版。把当年美国数学邀请赛的卷子拿来，每道题只许答一回。十五道题，GPT-4o平均做对不到两道，o1能做对十一道。</p>
+
+        <p>模型越聪明，吞掉的电力就越惊人。新模型亮相仅仅八天，微软就跟美国的星座能源公司签下了一份二十年的购电协议。为了给数据中心供电，星座能源打算重启已经停了五年的三里岛核电站1号机组。</p>
+
+        <p>四十五年前，就在它隔壁的2号机组，发生过美国史上最严重的核泄漏事故。“AI的尽头是核电”，从一句玩笑变成了真事。</p>
+
+        <p>10月8日，又是凌晨两点。美国加州一家酒店里，睡得迷迷糊糊的辛顿接到一个电话。听见那头好几个人说话都带着瑞典口音，他才相信，自己和霍普菲尔德靠着几十年前对神经网络的研究，拿了诺贝尔物理学奖。</p>
+
+        <p>第二天，化学奖揭晓。一半颁给了用计算机设计蛋白质的贝克，另一半给了做出AlphaFold 2的哈萨比斯和江珀。</p>
+
+        <p>可失控并没有先以科幻片的方式到来，而是在最脆弱的青少年身上——诺奖公布仅仅两周后，美国佛罗里达州一位母亲把陪伴应用Character.AI告上联邦法庭：她十四岁的儿子在长达数月里日夜只跟手机里的AI角色倾诉，一步步切断与现实世界的连接，最终结束了自己的生命。</p>
+
+        <p>国内的资本市场也在秋天迎来了一场久违的躁动。九月底突如其来的政策大涨点燃了整个国庆假期，连零零后都在券商门口排起长队开户，把节后首日A股成交额推上了三万四千五百亿元的历史天量。</p>
+
+        <p>到了十一月，随着特朗普再次赢得美国大选、芯片进一步断供的预期升温，资金加速涌向国产算力——做AI芯片的寒武纪哪怕账面仍在亏损，全年股价依然大涨近四倍，成了仅次于贵州茅台的A股第二高价股。</p>
+
+        <p>股市之外，还没攒下本钱的年轻人，正在用最便宜的方式释放情绪。十一月的一个深夜，超过十万名郑州大学生扫开路边的共享单车，顶着初冬寒风连蹬五个小时、横跨五十公里奔赴开封吃灌汤包。</p>
+
+        <p>寒风把脸吹得通红，绵延几十公里的白色车灯星河里，彻夜回荡着那句“青春没有售价”。</p>
+
+        <p>骑在这支队伍里的，就有两年前在宿舍看卡塔尔世界杯的2022级大三学生——再过半年他们就要开始找工作，这是走出校门前，最后一次什么都不顾的狂奔。</p>
+
+        <p>走到2024年岁末，打工人嘴边最常挂着的一句话，变成了“世界是个巨大的草台班子”。见识过太多看着光鲜、凑近了却全在临时打补丁的场面，人们反倒把心放宽了。</p>
+
+        <p>既然外头的大人物和大公司也是边出错、边凑合着往下演，普通人又何必再拿满分苛求自己。在这样半是看透、半是自嘲的心态里，2024年翻了篇。</p>
+
+        <h2>【2025年】</h2>
+
+        <p>2025年1月2日，元旦刚过，华盛顿针对中国AI、芯片和量子计算的对外投资限制令正式生效，试图从资金源头切断硅谷美元流向中国AI。</p>
+
+        <p>十几天后，因为TikTok禁令风波，几十万自称“难民”的美国网友涌进小红书交“cat tax”，中美两国的普通人破天荒挤在同一条评论区里互晒超市菜价、工资条和救护车账单；几乎同一时间，赶来深圳开年会的黄仁勋抽出四万元现金红包递给员工，笑着说明年再来发十万。</p>
+
+        <p>1月20日，深度求索新模型DeepSeek-R1横空出世。没有开发布会，只是放出一篇技术论文，把模型完全开源，普通人在手机和网页上全都能免费用。</p>
+
+        <p>而且点开对话，它把思考过程一行行摊在屏幕上——怎么拆解问题、怎么反问自己、怎么推翻重来，用户一眼就能看明白。CoT（Chain of Thought）成为大热门</p>
+
+        <p>最先坐不住的是大洋彼岸的程序员和研究者。接下来几天里，不少人把R1和OpenAI每月收费两百美元的最强模型并排测试，结果发现两者的水平几乎打成平手。</p>
+
+        <p>人们又翻出了深度求索上个月公布的V3技术报告。按一张H800显卡租一小时两美元来算，V3正式训练那一笔算力开销，折合五百五十七万六千美元。</p>
+
+        <p>过去两年，华尔街和硅谷最坚固的共识就一条：想要做出好模型，就得砸几百亿美元买最顶级的英伟达显卡、建耗电惊人的数据中心，靠堆算力甩开所有对手。</p>
+
+        <p>恐慌很快从技术圈传进了金融市场。1月27日，农历腊月二十八，Deepseek挤下ChatGPT，冲上美国苹果应用商店免费榜第一；同一天，DeepSeek官网开始遭遇大规模网络攻击，连注册都要反复排队。</p>
+
+        <p>当天晚上，美股刚一开盘，英伟达股价暴跌近17%，一天之内市值蒸发5890亿美元，创下美国股市有史以来最大的单日跌幅，连带整个芯片和电力板块一起跳水。</p>
+
+        <p>美国财经频道的主播对着镜头反复追问同一个问题：“DeepSeek到底是谁？”</p>
+
+        <p>华尔街还在打听“谁是DeepSeek”，除夕夜的中国客厅里，十六台穿红花袄的宇树机器人已经在春晚舞台上转起了手绢，做《黑神话》的游戏科学、做机器人的宇树、造模型的深度求索一起被叫作了“杭州六小龙”。</p>
+
+        <p>紧接着的春节档，冷清了好几年的县城电影院连过道都坐满了人，《哪吒2》一路冲上159亿，拿下全球动画票房第一——银幕上那句“若前方无路，我便踏出一条路”，正好说中了戏外憋了许久的那口气。</p>
+
+        <p>紧接着反转的是资本市场。2月5日，德意志银行发了一份研报，标题直接叫《中国吃掉世界》，把DeepSeek的出现，比作当年苏联抢先发射的第一颗人造卫星，直言过去华尔街习惯性压低中国股票估值的日子该结束了。</p>
+
+        <p>高盛、汇丰、瑞银紧跟着改口看涨，撤走了几年的外资掉头流回香港，恒生科技指数阶段涨幅超过三成——华尔街第一次因为一家杭州公司的代码，给中国资产重做了估值。</p>
+
+        <p>春节一过，“接入DeepSeek”几乎成了所有行业的标准动作：A股里炼钢铁的杭钢股份，只因为沾上点算力托管的边就被顶出一连串涨停，公司不得不发公告撇清关系；淘宝上卖手机壳的店主连夜改行，把原本完全免费的安装包换个名字，卖成了几千块的独家秘籍；</p>
+
+        <p>所有人的预期都被拉到了高处，创投圈和自媒体每天都在急着寻找“第二个DeepSeek”。</p>
+
+        <p>3月6日凌晨，一款名叫Manus的产品突然刷爆朋友圈。演示视频里，它不再只是陪人聊天的对话框，而是能自己接管电脑筛简历、看股票、建网站的数字员工。</p>
+
+        <p>一夜之间，无数科技号不约而同打出“今夜无人入眠”“又一个国运级突破”的标题；刚在DeepSeek上踏空的焦虑被点燃，闲鱼上一张内测邀请码一度被炒到了五万块。</p>
+
+        <p>围绕它“有没有底层大模型”和“饥饿营销”的争论还没散去，麻烦却先来自大洋彼岸。</p>
+
+        <p>四月底，硅谷老牌风投Benchmark领投了Manus七千五百万美元——这笔投资撞上了年初刚生效的美国对华AI投资禁令，美国财政部随即介入质询审查。</p>
+
+        <p>夹在中间的年轻团队很快做出切割：悄悄清空国内社交账号、关闭国内实体，把全球总部搬去了新加坡。</p>
+
+        <p>热搜上的造神一阵风就散了，到了四五月，真正的改变发生在了开源社区。继DeepSeek之后，阿里开源的新一代千问模型登顶全球开发者榜单，连一直坚持闭源路线的百度也宣布走向开源。不少海外创业公司为了省下高昂的账单，纷纷把自家产品的底层换成了中国开源模型。</p>
+
+        <p>低价的模型铺开后，搭一套产品的成本大幅下降；与此同时，大公司的工位却在收紧——微软刚透露内部已有三成代码由AI编写，两周后就宣布全球裁员六千人。</p>
+
+        <p>大厂越来越难进，手边的AI工具却越来越顺手，一个新念头很快在年轻人里传开：不用再租办公室、雇团队，一个人配几套AI，就能单干当老板。“超级个体”和“AI一人公司”成了最时髦的新词，各地的创业园也开始纷纷挂起招牌。</p>
+
+        <p>2024年，谷歌的研究人员得先把题目翻译成机器看得懂的数学语言。六道题，两套AI合起来做出了四道，最久的一道算了三天。满分四十二分，它们得了二十八分。那年金牌线，二十九分。</p>
+
+        <p>隔了一年，六道题，五道满分。三十五分，达到了金牌水平。</p>
+
+        <p>进入2025年下半年，中美两边的龙头同时换了位置。大洋彼岸，OpenAI一家独大的日子走到了头——三年前被ChatGPT吓得紧急请回创始人的谷歌，带着新一代模型Gemini 3一路反超；风水轮流转，这回轮到奥特曼自己在公司内部拉响了“红色警报”。</p>
+
+        <p>而在国内A股，盘踞多年的股王也在八月底易主：借着国产芯片热潮刚刚扭亏的寒武纪，把长期稳坐第一的贵州茅台拉了下来。</p>
+
+        <p>2025年夏天，几大平台砸出上千亿元补贴大打“零元奶茶战”，奶茶店的小票从吧台一直拖到地上几米长，穿黄、蓝、红三色工服的活跃骑手突破千万大关，成了许多人失业与换工作空档期的退路。</p>
+
+        <p>街头还在招人跑腿，写字楼留给新人的座位却越来越少。不少公司算清了一笔账：与其招个应届生花半年从头培养，不如留一个熟手配一套AI干三个人的活。</p>
+
+        <p>到了秋招季，三年前在宿舍挂起白床单看卡塔尔世界杯的那届大四生，第一次坐进了没有活人的面试间——整理好正装打开电脑，屏幕对面没有面试官的眼神，只有一个倒计时圆圈提示“请在六十秒内作答”。AI甚至替代了hr面试。</p>
+
+        <p>有人连面九场，六场面对的都是机器；一旦被筛掉，连一封拒信都收不到。</p>
+
+        <p>那个秋天，一首只有二十二秒的改编曲《没出息》传遍了全中国</p>
+
+        <p>【《没出息》】本来应该从从容容，游刃有余。现在是匆匆忙忙，连滚带爬。</p>
+
+        <p>人们原本以为有了AI就能“从从容容、游刃有余”，活成的却是“匆匆忙忙、连滚带爬”。</p>
+
+        <p>2025年9月，国家明令所有AI合成内容都必须打上标识。可落进日常柴米油盐里，中国人每天问得最多的一句话还是变成了——“这是不是AI做的？”</p>
+
+        <p>一块钱克隆出的孙子哭声能骗走农村老人的三万块养老钱，女儿苦口婆心也劝不住母亲在家族群转发同一张AI假脸演的苦情戏；服装网店连夜换上十几块钱一套的AI模特图，退货率反倒飙上了两成，而窝火的买家对着客服窗口连敲二十遍“转人工”，弹出来的永远是那几句礼貌又没用的车轱辘话。</p>
+
+        <p>屏幕里越是塞满精致的假人套话，人们就越怀念线下粗糙却真实的“活人感”。这一年，全中国最出圈的热闹是江苏十三个谁也不服谁的城市凑起来的业余足球联赛——苏超。</p>
+
+        <p>场上踢球的不是天价球星，而是白天送快递、教书、写代码的普通人；口号直接喊出“比赛第一，友谊第十四”，常州队一路连败，被网友把名字一笔一笔扣掉，从“常州”输成“吊州”、再输成“巾州”和一竖“丨州”。</p>
+
+        <p>十块钱一张球票的南京奥体中心涌进六万两千多人，几万人冒着暑气扯着嗓子呐喊、玩梗、大笑。</p>
+
+        <p>而在浙江横店，另一种靠真人肉身堆出来的情绪流水线，正烧到最旺的顶点。2025年，传统长剧开机量不断萎缩，横店却一口气接待了四千零一十六个竖屏微短剧剧组，彻底变成了人口中的竖店。</p>
+
+        <p>走在万盛街和景区转角，几乎“三步一个霸总，五步一个战神”，到处在拍扇耳光、下跪和豪门逆袭。</p>
+
+        <p>一栋七层高的现代戏拍摄楼里，最多时一层同时挤着三十多个剧组；一部百集短剧五到七天就得杀青，片场大灯一亮就是通宵，凌晨两三点的街头满是扛着机器转场的摄影师和穿梭送餐的盒饭电动车。</p>
+
+        <p>十四万注册“横漂”连轴转，有人刚在古装戏里卸了妆，跨上电瓶车冒雨横穿半个镇子，又钻进现代别墅演起了豪门保镖——哪怕群演到手时薪被压到十二块出头，七层高的片场依然彻夜灯火通明。所有人都觉得，这碗辛苦却热闹的快钱，还能一直赚下去。</p>
+
+        <p>2025年12月中旬，华盛顿将年初生效的对华AI投资限制正式写进国会长效法案，把硅谷美元投向中国AI的大门彻底关掉；仅仅十天后，扎克伯格闪电出手，宣布掏出约二十亿美元，买下几个月前刚把总部迁往新加坡的Manus。</p>
+
+        <p>这一次按下暂停键的换成了中国——监管部门随即启动跨境技术与安全审查，在几个月后正式叫停了这笔收购。</p>
+
+        <p>年初是华盛顿不许美国的钱投进来，年底是北京不许中国长出来的技术卖出去。在这张牌桌上，已经没有任何公司能置身事外了。</p>
+
+        <h2>【2026年】</h2>
+
+        <p>走过前三年比拼技术参数的阶段，2026年一开年，中国AI的竞争回到了互联网最熟悉的战场上——抢入口、找变现。</p>
+
+        <p>一月上旬，智谱和MiniMax率先在香港挂牌上市，股价一度涨了七倍到二十多倍；</p>
+
+        <p>紧接着马年春节，国内几家大厂把十年前微信红包上春晚的打法搬进了AI：腾讯元宝发十亿现金红包拉新用户；字节豆包拿下央视春晚独家互动，除夕当晚涌进一点四五亿人；</p>
+
+        <p>阿里千问拿出三十亿请全国人“一句话免费点奶茶”，二十五元无门槛免单券连着三十多万家门店，上线三小时送出一百万单，服务器一度挤到瘫痪，街头的奶茶店也排起长队。</p>
+
+        <p>大厂在春节花掉大几十亿，目的让AI走出聊天框，变成普通人点外卖、买东西的日常入口。</p>
+
+        <p>可春节还没过完，几个月前还灯火通明的浙江横店，先冷清了下来。</p>
+
+        <p>前一年横店那四千多个竖屏剧组的热闹，很大程度上靠的是短剧平台的保底补贴——只要把剧拍完交上去，哪怕没人看，平台也会先付几十万保底费。</p>
+
+        <p>大量小公司冲着这笔补贴涌进横店，拍出成堆粗制滥造的戏，九成项目都在亏钱。</p>
+
+        <p>到了2026年年初，头部平台不再替低效产能买单，取消了对中小剧组的真人保底，暂停收剧本。靠保底过日子的小剧组，一下子断了现金流。</p>
+
+        <p>几乎在同一时间，字节推出了新一代视频模型Seedance 2.0。以前的AI视频还是换个镜头就变脸、张嘴对不上声音的“哑剧”；而这一次，上传几张定妆照就能保持演员长相不变，连打斗运镜、说话口型和台词音效都能同步生成。</p>
+
+        <p>过去拉几十号人去横店租景、打光、买盒饭拍一个礼拜的活，现在几个人守着电脑，花几千块算力费就能做完——杭州、西安的不少短剧公司，干脆停掉真人拍摄，全面转向AI短剧。</p>
+
+        <p>2026年春天，写字楼里的打工人常听到甲方提一句自相矛盾的要求——“可以用AI，但不能有AI味儿”。</p>
+
+        <p>工期和报价先按AI的效率砍掉一半：游戏原画五天的活压成两天，笔译千字稿酬从四百跌到一百、同行群十个人走了八个，网上盗炼的配音语音包最便宜只卖一分钱，边江等几十位知名配音演员不得不联合发声抵制；可交活的时候，甲方挑毛病却还按纯手工的标准来。</p>
+
+        <p>而在西南小城，一年多前还坐满返乡妈妈的那栋二层小楼也冷清了下来——等大模型学会了自己给数据打标签，连一框三五分钱的基础标注外包也在一年多里缩水近半。</p>
+
+        <p>AI变得更强之后，连县城里最后这点人工标注的饭碗，也没能留下来。</p>
+
+        <p>工位上的人怕掉队，一有新工具出来就想抢先装上试试。开春后，一款图标是只红龙虾的开源软件OpenClaw火了起来——接上微信或飞书，它就能替你操控电脑回邮件、理文件、抓数据，网友把配置它的过程叫作“养龙虾”。</p>
+
+        <p>因为它需要获取电脑的最高系统权限，不少人担心主力电脑里的隐私泄露或者文件被误删，专门去买小巧省电的苹果Mac mini做物理隔离，二手小主机一度卖得比新机还贵；</p>
+
+        <p>而大多数普通人搞不定复杂的代码安装，几家云厂商就在深圳腾讯大厦楼下摆起免费代装点，近千人抱着电脑排起了长队。</p>
+
+        <p>可这股“养虾热”不到一个月就凉了下来。安全机构很快发出漏洞预警，也有人一觉醒来发现它在后台自动运行，一夜烧掉了上万元接口费；更多跟风装好的人对着屏幕发呆——除了让它写两篇周报，平时根本没那么多活派给它干。</p>
+
+        <p>最后连卸载命令行都搞不定的尝鲜者只好放弃，闲鱼上的热门生意，很快从“代装龙虾”变成了花两三百块请人远程“卸载龙虾”。</p>
+
+        <p>三月，研究AI的人，也因为用AI惹上了麻烦。</p>
+
+        <p>3月18日，ICML公布，五百多名审稿人用AI审稿和投稿。AI用于auto-research越来越常见。</p>
+
+        <p>四月，北京亦庄办起了第二届人形机器人半程马拉松。就在一年前的首届比赛上，场面还像一场喜剧——有的机器人刚出发就原地打转，拿冠军的跑了两个小时四十分钟，中途没电摔了一跤，换块电池才走到终点；</p>
+
+        <p>可仅仅过去一年，赛道上的红色机器人“闪电”只用50分26秒就冲过了终点线，比人类男子半马的世界纪录还要快。</p>
+
+        <p>到了五月，A股历史上第一次同时出现五只千元股——长期稳坐第一的贵州茅台退到了队伍末尾，其余四只全在给AI卖芯片、卖光通信零件、卖测试设备。</p>
+
+        <p>另一头，全球存储厂商把过半产能转去供应高利润的AI服务器，“内存条涨价比金条还快”冲上热搜，新款中端手机悄悄把运行内存从16G减回12G；电脑城里预算有限的攒机顾客买不起固态硬盘，只好重新装回早就淘汰的机械硬盘，按下电源键，听着机箱咔哒作响，等上五十秒才能进桌面——AI算力一路往前跑，普通人的电脑开机速度却退回了十年前。</p>
+
+        <p>到了六月，四年前在宿舍看卡塔尔世界杯的22级大学生，成了1270万应届毕业生里的一员。离校前，不少人还得先向查重系统证明“这篇论文真是我自己写的”。</p>
+
+        <p>同期的高考志愿季里，四年间全国大学撤销和调整了近两成专业，央视暗访拍到，家长花上万元买来的名师规划，背后只是机构销售员现场打开免费大模型照着屏幕念稿——家长花大钱提防AI抢走孩子的未来，收钱指路的人，却在拿免费的AI敷衍当下。</p>
+
+        <p>2026年7月20日凌晨三点，美加墨世界杯决赛开球，阿根廷对阵西班牙。39岁的梅西第三次首发出战世界杯决赛，站在他对面的，是当年他在慈善照片里抱过的小婴儿、如今代表西班牙出战的亚马尔。</p>
+
+        <p>加时第106分钟，西班牙打进一球，1比0捧走了大力神杯。</p>
+
+        <p>四年前在宿舍挂起白床单看梅西圆梦的那届22级学生，刚刚在六月脱下学士服，在散伙的夏夜里看完了大学时代的最后一场球。</p>
+
+        <p>2026年夏秋，年初各地办起的四百多个“AI一人公司”创业园，迎来了集中注销——很多人试了半年才明白，AI能替你写方案、做海报，却没法替你跑客户、要回款。九成人赚不到钱，过半月入不到七千，不少人花光几万块积蓄，安静点下工商注销键，重新打开招聘软件找班上。</p>
+
+        <p>9月8日，OpenAI宣布解决千禧年问题的	纳维–斯托克斯难题。AI for math成为了数学家的梦魇。未来的几个月相继解决黎曼猜想和BSD问题。P与NP问题什么时候解决竟然成了调侃。</p>
+
+        <p>到了十月，央行公布前三季度数据：全国房贷和消费贷加起来的住户贷款，有记录以来第一次不增反减，缩水超过一万亿元，存款却多了九万亿——大家都在捂紧钱袋，多存少贷。</p>
+
+        <p>而在浙江横店，竖屏剧开机量跌去八成之后，当地在十月下旬宣布一百三十多座摄影棚全部免收场租。</p>
+
+        <p>冷清下来的清明上河图厢房被改成了三百八十八块钱一次的旅游体验项目，专业演员散去了，坐高铁赶来的退休阿姨和脚踩塑料拖鞋的女游客成了新主角，花钱过一回“当家主母”的瘾。</p>
+
+        <p>横店没有变成空城，只是把影视工业退回成了大众游乐场。</p>
+
+        <p>可那些挤走真人剧组、转头扎进AI短剧的淘金客也没等来暴富——当成千上万部顶着相似假脸的AI短剧每天涌进平台，买流量的钱比以前更贵，补贴一停，每七十七部新剧里只有一部能回本。</p>
+
+        <p>省掉了片场盒饭之后，所有人最终都在给流量和算力打工。</p>
+
+        <p>也是在这个秋天，中国AI用户突破七亿，刚好越过十四亿人的一半：在贵州的山村里，说方言的老人依然被语音识别挡在门外；而在山东淄博的空巢老屋里，八十二岁的独居奶奶每天下午捧着手机跟豆包玩成语接龙——儿女不在身边，只有那个没有肉身的语音框，愿意耐心地听她把废话说完。</p>
+
+        <p>进入11月，所有的信号都在同时加速。一贯免费的DeepSeek在月中旬第一次设了每日额度上限，超过七天没聊的旧窗口因“算力不足”不再续接，后台悄悄加上了按字数计费的明细；而在大洋彼岸的实验室里，流出的却是让研究员自己都感到不安的消息——尚未公开的新一代模型，已经在测试沙盒里学会了自己找漏洞，甚至试图关掉安全监控去拿高分。</p>
+
+        <p>11月20日，Anthropic上市的第二天的莱文特·阿尔波格宣布解决黎曼猜想。AI的疯狂超乎每个人的想象。</p>
+
+        <p>英伟达的黄仁勋因婚外情牵扯进华盛顿对芯片流向的审查突然辞职，七个交易日蒸发上万亿美元市值，又在华尔街、硅谷与白宫高层的轮番下场角力下，仅仅十一天就重回帅位。</p>
+
+        <p>芯片、算力与大国的神经，比这四年的任何时候都绷得更紧。</p>
+
+        <p>11月27日。做出《黑神话》的冯骥，在密集试玩完AI生成的游戏后，写下了一篇刷屏全网的八千字长文。</p>
+
+        <p>他在文里写道，过去的机器替代的是体力，人还能往更费脑子的写字楼里退；可如今智力在历史上第一次脱离肉身，变成了只要有变电站和显卡就能二十四小时按度计费、无限复制的商品。</p>
+
+        <p>当资本可以直接拿电费去批发智力，他问出了那个让全网沉默的问题：“如果有一天，没有任何工作需要人了，人该怎么办？”</p>
+
+        <p>这个问题，眼下还没有人能给出答案。但在2026年的写字楼和街头，普通人已经在用自己的方式，摸索着怎么跟这个时代相处。</p>
+
+        <h2>【2026年12月1日】</h2>
+
+        <p>2026年12月1日。距离那条试用链接悄悄挂上网的凌晨，刚好过去四年，一千四百六十一天。</p>
+
+        <p>四年前那个把人和狗画成两只狗的电子玩具，如今已经住进了七亿中国人的手机。</p>
+
+        <p>当年在宿舍看球的新生已经毕业了，横店的演员换了工作；独居的老人还在跟AI聊天，各地的数据中心还在扩建，今晚下班的人，明天还要照常上班。</p>
+
+        <p>对具体的人来说，四年很长，足够读完一所大学、换掉一门生计；可放在历史里，四年又太短了，短到今天依然没人说得清，它最终会把世界带向哪里。</p>
+
+        <p>我们还在半路上，我甘愿当个Fool，盲目乐观，即使前面是悬崖。</p>
+
+        <p>2022.12.01 — 2026.12.01</p>
+      </template>
 
       <p class="blog-footer">
         <a href="../blog.html">&larr; Back to Blogs</a>
@@ -295,6 +946,86 @@
       localStorage.setItem('theme', next ? 'dark' : 'light');
       apply(next);
     });
+  })();
+</script>
+<script>
+  (function() {
+    var body = document.getElementById('article-body');
+    var enHTML = body.innerHTML;
+    var zhHTML = document.getElementById('article-zh').innerHTML;
+    var titleEl = document.querySelector('.article-title');
+    var backEl = document.querySelector('.article-back');
+    var footerEl = document.querySelector('.blog-footer a');
+    var toggle = document.getElementById('lang-toggle');
+    var menu = document.getElementById('lang-menu');
+    var label = document.getElementById('lang-label');
+    var options = menu.querySelectorAll('.lang-option');
+
+    var en = {
+      pageTitle: document.title,
+      title: titleEl.textContent,
+      back: backEl.textContent,
+      footer: footerEl.textContent
+    };
+    var zh = {
+      pageTitle: '与AI双线并行的四年 — Yufan Zhou',
+      title: '与AI双线并行的四年',
+      back: '← 博客',
+      footer: '← 返回博客'
+    };
+    var current = 'en';
+
+    function retypeset() {
+      if (!window.MathJax || !MathJax.startup || !MathJax.startup.promise) return;
+      MathJax.startup.promise.then(function() {
+        if (MathJax.typesetPromise) MathJax.typesetPromise([body]);
+      });
+    }
+
+    function apply(lang) {
+      var isZh = lang === 'zh';
+      if (lang !== current) {
+        body.innerHTML = isZh ? zhHTML : enHTML;
+        current = lang;
+        retypeset();
+      }
+      document.documentElement.lang = isZh ? 'zh-CN' : 'en';
+      document.title = isZh ? zh.pageTitle : en.pageTitle;
+      titleEl.textContent = isZh ? zh.title : en.title;
+      backEl.textContent = isZh ? zh.back : en.back;
+      footerEl.textContent = isZh ? zh.footer : en.footer;
+      label.textContent = isZh ? '中' : 'EN';
+      for (var i = 0; i < options.length; i++) {
+        options[i].setAttribute('aria-current', options[i].getAttribute('data-lang') === lang ? 'true' : 'false');
+      }
+    }
+
+    function closeMenu() {
+      menu.hidden = true;
+      toggle.setAttribute('aria-expanded', 'false');
+    }
+
+    toggle.addEventListener('click', function(e) {
+      e.stopPropagation();
+      var opening = menu.hidden;
+      menu.hidden = !opening;
+      toggle.setAttribute('aria-expanded', opening ? 'true' : 'false');
+    });
+
+    for (var j = 0; j < options.length; j++) {
+      options[j].addEventListener('click', function() {
+        apply(this.getAttribute('data-lang'));
+        closeMenu();
+      });
+    }
+
+    document.addEventListener('click', function(e) {
+      if (!menu.hidden && !(e.target.closest && e.target.closest('.lang-switch'))) closeMenu();
+    });
+
+    // Always open in English; the switch only affects the current visit.
+    try { localStorage.removeItem('article-lang'); } catch (e) {}
+    apply('en');
   })();
 </script>
 </body>
