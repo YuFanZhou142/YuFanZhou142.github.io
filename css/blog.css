@@ -185,6 +185,10 @@
   max-width: 27rem;
 }
 
+.photo-essay .article-figure-phone {
+  max-width: 16rem;
+}
+
 .photo-essay .article-figure > a {
   display: block;
 }
@@ -208,17 +212,27 @@
 .photo-essay .article-figure-pair {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 18px;
+  column-gap: 18px;
   margin: 24px 0;
 }
 
 .photo-essay .article-figure-pair .article-figure {
+  display: grid;
+  grid-row: span 2;
+  grid-template-rows: 1fr auto;
+  grid-template-rows: subgrid;
   margin: 0 auto;
 }
 
 @media screen and (max-width: 700px) {
   .photo-essay .article-figure-pair {
     grid-template-columns: 1fr;
+    row-gap: 18px;
+  }
+
+  .photo-essay .article-figure-pair .article-figure {
+    display: block;
+    grid-row: auto;
   }
 }
 
