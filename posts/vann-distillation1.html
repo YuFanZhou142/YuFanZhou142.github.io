@@ -20,7 +20,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../css/style.css">
-  <link rel="stylesheet" href="../css/blog.css?v=8">
+  <link rel="stylesheet" href="../css/blog.css?v=9">
   <script>
     window.MathJax = {
       tex: {
@@ -410,8 +410,16 @@
       backEl.textContent = isZh ? zh.back : en.back;
       footerEl.textContent = isZh ? zh.footer : en.footer;
       label.textContent = isZh ? '中' : 'EN';
+      // Chinese view renders Chinese text in Songti (宋体).
+      body.classList.toggle('zh-song', isZh);
+      titleEl.classList.toggle('zh-song', isZh);
+      backEl.classList.toggle('zh-song', isZh);
+      footerEl.classList.toggle('zh-song', isZh);
+      label.classList.toggle('zh-song', isZh);
       for (var i = 0; i < options.length; i++) {
+        var isZhOption = options[i].getAttribute('data-lang') === 'zh';
         options[i].setAttribute('aria-current', options[i].getAttribute('data-lang') === lang ? 'true' : 'false');
+        options[i].classList.toggle('zh-song', isZhOption);
       }
     }
 
